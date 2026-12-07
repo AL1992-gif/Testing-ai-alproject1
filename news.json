@@ -1,16 +1,196 @@
 {
-  "generatedAt": "2026-12-06T21:18:25.970455+00:00",
-  "sourceCount": 7,
+  "generatedAt": "2026-12-07T02:47:05.129688+00:00",
+  "sourceCount": 6,
   "articles": [
     {
-      "id": "450533f144128ae9",
-      "title": "Australian shares set to rise despite Wall Street AI selloff - Capital Brief",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONE5mNzZvM0dpeTNkRGZxNk1YcjAzX0RKbl9tVUNkVllDVUlGTWtDUW1adjQ2MTZFd3lxNmFRbnlaTUJTcUZiZXNfa3NLeEtiaVpEc2ZKMzkwNmFaMmtMTWxrdnQwUlluU1BlRXBRYlBwZDlOd3RQWGVWUkhRVTU5VWZwNXlGZXpieDl5UXFIOEZXX2NPTURwaUFiemYyTzdVSGFJb2tMMHZ6aU91M0dVbGJoR1p5ekQtTUw5cjJCZEVqWXlFcUZuNFN0QTk3eUVVZGc?oc=5",
-      "source": "Capital Brief",
-      "publishedAt": "2026-12-06T21:08:00+00:00",
+      "id": "ab71764702f27237",
+      "title": "Why Tungsten Miner EQ Resources (ASX:EQR) Is Set to Join the S&P/ASX 200 This Month - Kalkine",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdHpiR1NCRHJRcWlReF85NUFCa3JoTEpLbnBNYTlXNG5mVUd5aGhvYmIweEpFVEhvTEo3Rk85SkdfS0hqejJnQTY0eXhCTTZjR0FvMnFLZFBGYklTM0FWRFVOOHdyZlpoN0VNVkFiVnRGUVRfNkluTjR3dTJvSWdtX01ZSHktZWVnYW5DVE8tTHFWdlRpaUVDd19wSmYzc3VzbVlteVpROE54RzBwZmhKNVltQQ?oc=5",
+      "source": "Kalkine",
+      "publishedAt": "2026-12-07T02:28:00+00:00",
       "category": "markets",
       "official": false,
-      "description": "Australian shares set to rise despite Wall Street AI selloff Capital Brief"
+      "description": "Why Tungsten Miner EQ Resources (ASX:EQR) Is Set to Join the S&P/ASX 200 This Month Kalkine"
+    },
+    {
+      "id": "c7d68c95d8c71027",
+      "title": "AU Morning Wrap | ASX 200 slips, Metcash flags cost inflation - Moomoo",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOVppNl9LdlJfeWJKVlZoakNXdVE0RHNITnFWQUxucE5NYkxza0wycmppdk5qaWlfVXJHd3dOeDUxNzYtY3hhOGdWNkx2LWFNdXZ5S0pMQ0ZVb2o1X0FuR0hYOFFkRjEwTGh0dV81LUpCNHJNVkZEcjNWd3NwV1NIQWM0NlQ4NVQxbEw5aWUzbldfTjZzYTFSTkZVY0lkV0hYWkZGMzU2ajhZeTZkSTNkcURB?oc=5",
+      "source": "Moomoo",
+      "publishedAt": "2026-12-07T02:13:31+00:00",
+      "category": "markets",
+      "official": false,
+      "description": "AU Morning Wrap | ASX 200 slips, Metcash flags cost inflation Moomoo"
+    },
+    {
+      "id": "bbd20333db458177",
+      "title": "Australian shares trade flat as miners balance weakness - Michael West Media",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOHhoaFVjY2QweC1SakFUU3E3Q2Fvb2JHQXhlMGRNczh6LUZQMnpxTEFGUVVvSWtkVG5QTHBGMmZnQjZPaVhuQmI0UTJNVlB1bmtRTjJpak5OeWM1NWdFdWhzbERSbHd2d0dEN1R3cEFRbTh0bUhWMmgwcDFnMS1qSjVlX1I0cWJoTmJF?oc=5",
+      "source": "Michael West Media",
+      "publishedAt": "2026-12-07T02:01:27+00:00",
+      "category": "markets",
+      "official": false,
+      "description": "Australian shares trade flat as miners balance weakness Michael West Media"
+    },
+    {
+      "id": "e312bc35c8d1a9b6",
+      "title": "ASX Midday Sector Update: Materials Stocks Rise, Financials Struggle - Yahoo Finance Australia",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaW8zRXlqQlR2eUdEbHZPVXRVYU1JVDdSeERnWE9ndjFvVGQtMmdzemZ1QmhhS0lBcFVUNFRxeXd5YnpVMER2dEIwTWpjVm5hc0MxbUo2c1pMN2dBSlpIcHp6cDQ0eGRUMWVpNmpKWllEcHBHQnJsUkwybnNNYTBHZDZzRFBqLWlSWDc4?oc=5",
+      "source": "Yahoo Finance Australia",
+      "publishedAt": "2026-12-07T02:01:00+00:00",
+      "category": "markets",
+      "official": false,
+      "description": "ASX Midday Sector Update: Materials Stocks Rise, Financials Struggle Yahoo Finance Australia"
+    },
+    {
+      "id": "020ad68ede6fef1b",
+      "title": "ASX climbs near record on bets RBA rate rises are over - The Nightly",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdUpRQlhMUm5XNFRxc1BVQ3BIaTFQTmpoS3JXUzBPLVp6Sy1BMTB3cmFKWWg2anNDdXVXb19fdXAtZUZkakFLanFocVAwX0JrVjZzbEJCQVlRd2pjZUtnR2VpUWV1dU1YeDF1X3l1ajE3UUV5cXNZa21YMm9POXRueGdMUUJZNGJhQlRTQWszSlBBYkxLUXNrWmFnZndmWUR4R1E?oc=5",
+      "source": "The Nightly",
+      "publishedAt": "2026-12-07T01:52:13+00:00",
+      "category": "markets",
+      "official": false,
+      "description": "ASX climbs near record on bets RBA rate rises are over The Nightly"
+    },
+    {
+      "id": "74d83abac3c5c633",
+      "title": "The Aussie dollar just hit a one year low. These ASX shares could benefit - The Motley Fool Australia",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV2pCdFFaT2t0S1ZVd2FibUZGaXo0M1V4OXpfRFZEWWNYcTJ2ZUdjMnEyUzQ5OWlndU1acGFxbnMtcXRFQXUwbjNIVnhLcU1ZMUI0NFIyd2VTWlVvczBORzVuZndmQ29qU2doajZDdGh5Y3IzaVpuRlI1b0dISlZGbGtsaUotcTk0ZnVEZGFmRDctVWhZV1lTX20xcXVKRzRPb0xWUFliUGZSenVu?oc=5",
+      "source": "The Motley Fool Australia",
+      "publishedAt": "2026-12-07T01:22:43+00:00",
+      "category": "markets",
+      "official": false,
+      "description": "The Aussie dollar just hit a one year low. These ASX shares could benefit The Motley Fool Australia"
+    },
+    {
+      "id": "f5bdaf68307c4be7",
+      "title": "ASX energy giant attracts interest - Morningstar Australia",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9rSDlWWFhNMEVtVklBdk1WSFAtZXVnbXVETTlqU1FvUmJ2Qk9qLV9GNGxzNUxxMmRlaXU2bjBEaGVtZFUwSzhEMXNrLVBVb3F6b0ZDSHFnVGNXMjFMZlFxOUN2M05oaTh0S1o5eG9UcFFMZ2hfLUdRLWxkSU4?oc=5",
+      "source": "Morningstar Australia",
+      "publishedAt": "2026-12-07T01:07:30+00:00",
+      "category": "markets",
+      "official": false,
+      "description": "ASX energy giant attracts interest Morningstar Australia"
+    },
+    {
+      "id": "30b806d5f9189b03",
+      "title": "Insider Trades: 4 ASX 200 directors bought and sold these stocks last week - Market Index",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUW1UZzhBdzI5Ykg1NmxzUmhTVmpNODhGakZFbFlXcGFrNjI4Zndxa3EwakoxX1V1WXJQRjdHWVNiNVhadlE3bDlTUFhHdm9wbEZPeGZyamt1ZkxjSmViTnl1TXhPaWRuUWwwTjZqZUF5OHB0eTh1b2FiVmdvWFQzeG5BTEt1TGQxclN6SHNFNlJfRmdEQ2IwN0hxUEF6ZVZpZ2FBRi1SNXVuaXhITWJ5bTNTU1pyNm8?oc=5",
+      "source": "Market Index",
+      "publishedAt": "2026-12-07T00:48:37+00:00",
+      "category": "markets",
+      "official": false,
+      "description": "Insider Trades: 4 ASX 200 directors bought and sold these stocks last week Market Index"
+    },
+    {
+      "id": "6f3a851700563b6f",
+      "title": "ASX 200 reshuffle brings tungsten, biotechnology and consumer stocks into benchmark index - Yahoo Finance Australia",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSWwwbVJaRktYYzRQeE8zR1oteG9iWGVqYXVKYWpNNDhKY3FKQXQwa29IOC05M3RUY2JTRFltTFhuM1BsRE9KcTFrMjgyLXp6eUxiM2FNaC05OHZfSnQ1SXBlYmZScGFjbHFjY0FlQTJSRlN0cDFjZGtpOE5jSS1nVUhGRmkxQnVPc2c?oc=5",
+      "source": "Yahoo Finance Australia",
+      "publishedAt": "2026-12-07T00:12:00+00:00",
+      "category": "markets",
+      "official": false,
+      "description": "ASX 200 reshuffle brings tungsten, biotechnology and consumer stocks into benchmark index Yahoo Finance Australia"
+    },
+    {
+      "id": "d8ff55387cfa7fe1",
+      "title": "ASX Sector Momentum Update: Materials and Resources Improve as Consumer Discretionary Enters Lagging - Kalkine",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOb0plUnJNT3lpQkJVdVZET1c1OFNuemtXazZmQkhLLVF1NFgtcFotX29TdFdlRnJYcGNUdUZmY055c015QVRvQ1p4TGszNUN3Zzk1Y0VlWmxNZFY5RGs2WmYxT2tzRmdJRmhZdVl2c0pmRmE2eEYxVWxndzlaUDRoaC1YSkZKQmEzTk83ZThmQXFyV0xBS0pGZTdtRXhMamVtdnVsdUFscVlSY01aYkxMSHBaUk0ySm53NUYxQUM5NEg2TlhIOWJIWWRBemhUMDdr?oc=5",
+      "source": "Kalkine",
+      "publishedAt": "2026-12-07T00:11:13+00:00",
+      "category": "markets",
+      "official": false,
+      "description": "ASX Sector Momentum Update: Materials and Resources Improve as Consumer Discretionary Enters Lagging Kalkine"
+    },
+    {
+      "id": "319a04a3a2e2fea5",
+      "title": "ASX Sector Performance: Healthcare and Utilities Lead as Energy and Resources Retreat - Kalkine",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaUd1aEd3QXQ4WmtVbzVJSW5ERWFldjByY1hXZUY5S2N3RkEwVjZvZGtnNkxkR2hyWVVxa0hOc0UtSlExajdEWU55QXhSeGdYWXpSRkU0X2lhQVBmVTA1Q2IyM3pETjBERXN1QUNNQ2tuWFRJRVJMcmYtbnMweFJuZFdrN3pRZFQ0cExCUDBiaXpWbWxXTTZVVnFXTEotRnZ4RGZiMkxKZGVBbnRoT3pHVDV4UzQ5d3NLYndJaw?oc=5",
+      "source": "Kalkine",
+      "publishedAt": "2026-12-07T00:11:03+00:00",
+      "category": "markets",
+      "official": false,
+      "description": "ASX Sector Performance: Healthcare and Utilities Lead as Energy and Resources Retreat Kalkine"
+    },
+    {
+      "id": "6ea8ace2aa6dd1a7",
+      "title": "Australian Dollar Outlook: RBA, Fed and US CPI Raise the Stakes for AUD/USD - FOREX.com",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWlpjNE5WWV90QzNHTHI2dlMyejhoUmV0d1JQd1Rld1VoLWxuY1N6ZGpMa2VMbkZWQXNMajJnNXIyZ0lLTVBseWtMbER3eWRyM0NJX1RiQWdBc2JVMlJIWVpBSm5zR3ZfVUp1S0Z3X3FhdldvYi1XdXIyQVJMaEF1Z1prZk8xeE1yczVydTV0VjZVNmZEREREZXBvQklDNmZVV1BkbS00SDJMdFBSTVB3bW1sQW5yZ05Yamxqcg?oc=5",
+      "source": "FOREX.com",
+      "publishedAt": "2026-12-06T23:48:50+00:00",
+      "category": "markets",
+      "official": false,
+      "description": "Australian Dollar Outlook: RBA, Fed and US CPI Raise the Stakes for AUD/USD FOREX.com"
+    },
+    {
+      "id": "6c5fb3188be91f72",
+      "title": "ASX 200 stocks hitting fresh 52-week highs and lows – Week 50 - Market Index",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbEk4eGI0QlVYX2E0Q28xZm13LWNnRmtUb205SGhrQzVmMVhNMThuM0hYQi1pSlNsb3E1aGl0OFA4ZHdSaExyQWZQdXZXWDBPUjE3VEMwNHpuSlBQUk5EMkZobFBxaGllN1Bhb0R3VDFPRTNrZllBeVRuNW5SR3lCM1NoZmU3alRsYngyTHEyajQ2NEhlYzdaQTgxVkdHUllyb2c?oc=5",
+      "source": "Market Index",
+      "publishedAt": "2026-12-06T23:44:38+00:00",
+      "category": "markets",
+      "official": false,
+      "description": "ASX 200 stocks hitting fresh 52-week highs and lows – Week 50 Market Index"
+    },
+    {
+      "id": "b07347dfe24bd822",
+      "title": "ASX opens higher; Wall Street to start 23-hour trading - The Age",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbVp1ZWUzTlJEa1VIWnowUU5fMVU1a2RzdXk5Y3NTUGV6WXNmNUhORHJ1X1Fxa2tmMWNEU2Q1YWlwN2J5TmEtWkF5bG50c1NNRFZNVVhiZGhwcWlPb0xXSm52amNwaFlhVWE4b3hhdlQ3OEFZZVhFN0hxYXlqZEdiOG5WUnlleVNiUnVvanE0a3Z3U0tOeTd3Y0E3WHR2cmVBdFJxdHVtSlMtYXR2UDhMQXZaMA?oc=5",
+      "source": "The Age",
+      "publishedAt": "2026-12-06T23:06:31+00:00",
+      "category": "markets",
+      "official": false,
+      "description": "ASX opens higher; Wall Street to start 23-hour trading The Age"
+    },
+    {
+      "id": "0a33ca0ed95d1a01",
+      "title": "ASX Preview: Australian Shares to Rise as RBA Rate Decision Looms; Metcash Fiscal H1 Underlying Earnings Down, Revenue Up - Yahoo Finance Australia",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQczhfQUxTRG1YY0dBcmZQV094Tm8wdzdJNElPYXBTWTZlWmRhekozRXNYOGVXZFItWGh5U3kyeEVDMUJaODRTNjNZd0pnWENNekhfMlBNVXBWcmRFUTdYX3ZydDRhT0ItdWFVdEtXVm1OanEybWdPUmMtWm45V1VRMEdRUjBuOVRlbUhZ?oc=5",
+      "source": "Yahoo Finance Australia",
+      "publishedAt": "2026-12-06T23:03:22+00:00",
+      "category": "markets",
+      "official": false,
+      "description": "ASX Preview: Australian Shares to Rise as RBA Rate Decision Looms; Metcash Fiscal H1 Underlying Earnings Down, Revenue Up Yahoo Finance Australia"
+    },
+    {
+      "id": "a4f658b4cf8e16b4",
+      "title": "The Morning Catch-Up: ASX set to extend winning streak despite Wall Street tech rout - Yahoo Finance Australia",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORUc2T1o1NGR6NGdrRmtzTzF2ay1zRko1VWJrdVVrbjlXMnpXc1ItYTU1X2hpXzJ1dDRXajZYeHFrMDFZTmN2aGJJWGlYejVoeTRHVGVycXVOUHliMzNkUGJvUG9xZFFKdzJZM2hGc2Vvd01ucFBSZDY5LWFlMjZrZlFUQQ?oc=5",
+      "source": "Yahoo Finance Australia",
+      "publishedAt": "2026-12-06T22:39:00+00:00",
+      "category": "markets",
+      "official": false,
+      "description": "The Morning Catch-Up: ASX set to extend winning streak despite Wall Street tech rout Yahoo Finance Australia"
+    },
+    {
+      "id": "974ea5ddc032a4f8",
+      "title": "Goldman has 13 Buffett-like ASX picks. But big test looms for markets - AFR",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMnAxZ3lvNnlYd3pMSF9ITkdMdGZMUDlsN1ZJUUoyZUxHWmthWV9QZU9WRzFkMm5VQ21TYjBNNW1CdnVDbnF3ZEZZVFM0SGhTTDNVQlI4Y2IwWVVCX0Z2endoQXA1NmNNT2t1ak0wSWJfZl92dUg5VTJCdDh2Nm5Ba2JwenphRmhSV3A5Zk91UlBlOVIwTHZNZElPRV9tWkxnd29JSWJsa29ja0dWSGpsWDd6LWgwV00?oc=5",
+      "source": "AFR",
+      "publishedAt": "2026-12-06T22:19:00+00:00",
+      "category": "markets",
+      "official": false,
+      "description": "Goldman has 13 Buffett-like ASX picks. But big test looms for markets AFR"
+    },
+    {
+      "id": "8c7f2c9b4eaa66e6",
+      "title": "ChartWatch ASX Scans: Breville, Catapult Sports), Develop Global, Elevra Lithium, Larvotto Resources, Weebit Nano - Market Index",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVDJkX2pfSlpNTFFReHlLNklpX1dDTmJZSXZLMnk1c1R6aHFxVVpKVmwzSlhBMW1WQ1VTcHE1UmN3RnJDcllCbFV6MWVvSmduZmhOUWxBc1VZakpnWEVXNGYtYWtLMVNSMEUtSHh0YXcyWk8zYlFUaVJkTExTV081bG1xOWMzZVdOZjV0Z1ZBWGd6RlJEQ25IbmVmd3owQmZTRFEtY2ptX1FBdGRRY0xXUDRqOVpyTHJ4RDljOFVFMlduQ2tDdTFlQV9OVmE4RmR6SThmRHZYT1hNUQ?oc=5",
+      "source": "Market Index",
+      "publishedAt": "2026-12-06T22:04:23+00:00",
+      "category": "markets",
+      "official": false,
+      "description": "ChartWatch ASX Scans: Breville, Catapult Sports), Develop Global, Elevra Lithium, Larvotto Resources, Weebit Nano Market Index"
+    },
+    {
+      "id": "3e862db18e9e782f",
+      "title": "Morning Wrap: ASX 200 to rise, S&P 500 and Nasdaq fall on AI jitters and weak US jobs - Market Index",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcldaV2FPZnpJU2llWlVYR1BfZ0E3dURxREdtbXd3dFVEaXVpT3c0ZUlQckdIUWk2QjhQY3IxMW5ZQVl1X0F4RFA5X2NuYk9LRlowNjFHYUJpWEhiLUZQY2JpMWZEWnVuUDY0dXduTVYtZnRTZ3ZoVjRENmpuWkZrLUVCa0xURGhTNmFrdHM2TXZtS1h3NnZ5cDgyTURJa3M4eHg3d3hfaUU2dw?oc=5",
+      "source": "Market Index",
+      "publishedAt": "2026-12-06T21:44:23+00:00",
+      "category": "markets",
+      "official": false,
+      "description": "Morning Wrap: ASX 200 to rise, S&P 500 and Nasdaq fall on AI jitters and weak US jobs Market Index"
     },
     {
       "id": "c3a1c1be0c357451",
@@ -23,14 +203,14 @@
       "description": "5 things to watch on the ASX 200 on Monday 7 December 2026 The Motley Fool Australia"
     },
     {
-      "id": "34227898a39733b6",
-      "title": "Near a 52-week low: 1 great value ASX share I’d buy today - The Motley Fool Australia",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV2hlVG80b3p5cUFlVHFHSURoazZ6ODJDQlZLT0QwdWE3V2FOcjJWanZCM2JmTlhtZzhmWVVIM2tkRVlmQnZ2dFhmZ0dNWTZtQWZ0cW5VZk9xRU5jY1dCT05URHBrY05wekpZOUhMbXdtZFhWeVltVXNOT3ZpWVBLaXFCZDBhQm1fUkQ4N0JYNVA0aFlPUWc?oc=5",
-      "source": "The Motley Fool Australia",
-      "publishedAt": "2026-12-06T20:30:00+00:00",
-      "category": "markets",
+      "id": "eb31a99945075dc4",
+      "title": "December rate hold expected, but what comes next? - The Adviser",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeVFvM0VzSWlyM2NQOGpwY2pzRjF4WElHWmZjNG55ejJ4d0R5R3RmU2oyMEdFY0xYXzNGWjVkMmpEcXJQcjFZZ3g0bEMwZkVORmdfcUhrellzQzBoOU5CTm90NjNJVEUzdWtCSEZMR0J1MmxRVkhyTWMzZjI2cWlLUGpBUFpqMmhKWlZ2bDdwRFBLVGtTVF9N?oc=5",
+      "source": "The Adviser",
+      "publishedAt": "2026-12-06T20:04:55+00:00",
+      "category": "economy",
       "official": false,
-      "description": "Near a 52-week low: 1 great value ASX share I’d buy today The Motley Fool Australia"
+      "description": "December rate hold expected, but what comes next? The Adviser"
     },
     {
       "id": "a94944496b188206",
@@ -53,214 +233,44 @@
       "description": "You’re fired! 6 ASX stocks and ETFs to fire, 6 to hire for 2027 Livewire Markets"
     },
     {
-      "id": "d54f492735627d2d",
-      "title": "The 'sick, anxious' feeling of losing a lifetime of superannuation - ABC News & Headlines – Australian Broadcasting Corporation",
+      "id": "dfb9644552f88153",
+      "title": "About 600 investors who switched into self-managed super funds may lose it - ABC News & Headlines – Australian Broadcasting Corporation",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSlRmUE94Q1ZpemQyU2xOQ05tQUx2V1BqdWQ4S21nRnpQNkEzTmR6TUlzNXZzekUtby1oLVpGRUNvWVNNTkE2czR1d3NYOHZBWGJsWnBHU2NHcEEtR0Z6MTJlTFczbzBHQWNPSUVRejF4WmRQM2daUTFnUzk0ajU5eTJUNUh3c0dwbTdlaU1Ma2QtajVHdzFCTGNMbHJHdlRXREtGRWRnVS1VZ180a1NzRU5rZw?oc=5",
       "source": "ABC News & Headlines – Australian Broadcasting Corporation",
       "publishedAt": "2026-12-06T18:38:16+00:00",
       "category": "super",
       "official": false,
-      "description": "The 'sick, anxious' feeling of losing a lifetime of superannuation ABC News & Headlines – Australian Broadcasting Corporation"
+      "description": "About 600 investors who switched into self-managed super funds may lose it ABC News & Headlines – Australian Broadcasting Corporation"
     },
     {
-      "id": "2124c5ad6b9673ac",
-      "title": "ASX eyes gains, tech stocks weigh down Wall Street - SMH.com.au",
+      "id": "5ecddb0840222662",
+      "title": "Miners drive ASX higher, banks slide lower - SMH.com.au",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbDFqaHNkQmZVcjVocmdwQVZKQlVhX2VTQkJpX0M3MmxaYTVGRUI5bXo3cVUyQUVfQ200NVVsbkNYQ2d0NTNkb2VFTTBVdTZ3TkpNNFJUOTFjcVIwY2VIbFk2YkZzMkxwejhmT3Jjd0tndTk5VTkxNkgzbVJkamk5RFlsZGdfWU91TkI1RTJpY1JnUWRkbEZEWWtCUUlnT1ZQUWE1WWZxQnQ4cHl1TXJ3?oc=5",
       "source": "SMH.com.au",
       "publishedAt": "2026-12-06T18:23:59+00:00",
       "category": "markets",
       "official": false,
-      "description": "ASX eyes gains, tech stocks weigh down Wall Street SMH.com.au"
+      "description": "Miners drive ASX higher, banks slide lower SMH.com.au"
     },
     {
-      "id": "b877279e8eeaac53",
-      "title": "ASX eyes gains, tech stocks weigh down Wall Street - The Age",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbVp1ZWUzTlJEa1VIWnowUU5fMVU1a2RzdXk5Y3NTUGV6WXNmNUhORHJ1X1Fxa2tmMWNEU2Q1YWlwN2J5TmEtWkF5bG50c1NNRFZNVVhiZGhwcWlPb0xXSm52amNwaFlhVWE4b3hhdlQ3OEFZZVhFN0hxYXlqZEdiOG5WUnlleVNiUnVvanE0a3Z3U0tOeTd3Y0E3WHR2cmVBdFJxdHVtSlMtYXR2UDhMQXZaMA?oc=5",
-      "source": "The Age",
-      "publishedAt": "2026-12-06T18:23:59+00:00",
-      "category": "markets",
+      "id": "bb1798bab5259846",
+      "title": "Will the rate of inflation ever again lead with a two? - ABC News & Headlines – Australian Broadcasting Corporation",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVk1GQWVlT2Q2ay1tQjh3QW83NjZTMzRPNk9tdlZNSUR2TVh0Si1mR0pJQ2xHUzNSYmxsa0x4YTdrUTNjV05XYkFxd29jeGoyeFNpRzVDREtHNmNxMThDVXhuU3VodUhlRXp4TXNlZlA3Y0taTHFkeXBuTjViVTVUMXFWUzItOFBQVG83eVRZN3FjaUNHUnVPXw?oc=5",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "publishedAt": "2026-12-06T18:00:00+00:00",
+      "category": "economy",
       "official": false,
-      "description": "ASX eyes gains, tech stocks weigh down Wall Street The Age"
+      "description": "Will the rate of inflation ever again lead with a two? ABC News & Headlines – Australian Broadcasting Corporation"
     },
     {
-      "id": "dab211c74818d5ec",
-      "title": "The overlooked crunch behind the world’s growing power problem - The Courier Mail",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPM2lUejVJTTdNakt4VkdmNHhvTG5zczhqS3gxU2swNDlaQjZUWHJpUGlQdVlTelZyUUZhVGZEdnBtRFFibzJqYmdaVnVkWlhHZ2ZBbVBjZWNaaVotM1dDMXkta3BzRS1BS3lFdWwzaTV2Zm5meS1JOVF3Ym82TTR4VmZ1RFd1cjc5dkJ5dk9uRTU0UGtuamZnd21temFnM1dxM1pIUmhOb3VFc2V6MWw5enQ4WDdDMEhUTk9tSUFEVE9GbGx5WnZ0bk9kUVAxZnBNTzVrQ2pQM2tOVWFJajFfX2RTbUlVdzFz?oc=5",
-      "source": "The Courier Mail",
-      "publishedAt": "2026-12-06T18:03:32+00:00",
-      "category": "markets",
+      "id": "29e010659242b8dd",
+      "title": "Top Democratic senator Chuck Schumer announces 2028 retirement - ABC News & Headlines – Australian Broadcasting Corporation",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUTNWU2NpVnhSRmJkZWN1bGZlOHlNSFVDZUxvNkRKVFFiZk9hcWRVeS1PNWtBZlZ3U1o2S1FzRXZvTU1IWUNHQ2tRQmlRUWtsdGlkbEp3RE9uMFZuN3d5eGdNMXFTUTdWLWU3ZGs5LTA0WjdMOXZUeXV2S05KS0FkeHRaUm53R2dCdmJ1MnF4eFpoNmNveG9uOW1JSXdUTkk?oc=5",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "publishedAt": "2026-12-06T14:57:51+00:00",
+      "category": "super",
       "official": false,
-      "description": "The overlooked crunch behind the world’s growing power problem The Courier Mail"
-    },
-    {
-      "id": "646162e2ccd51c86",
-      "title": "Up 42.91% in a Year, Woolworths Group (ASX:WOW) Stands Out on S&P/ASX 200? - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdzZEakFUeHU4YzktSnhRbHdqcUJwNVdjd2lhOXp2Y3U0bUNJQmU1aFM2eXNDWmhVWm04SVJ0bnZQWGE3RFJwZ2JqSlNpSlpLQ3A5NE9DUzQ0T1pfWGsyWG9iUFkxV0lRdTBmcmdjQlZzTEFDM0diUllhUUsybzNYWW9WSEJFZTNIel9FeDFWMXgydGwtdUoyRzhiUzZFVC1hbnhtLQ?oc=5",
-      "source": "Kalkine",
-      "publishedAt": "2026-12-06T12:23:00+00:00",
-      "category": "markets",
-      "official": false,
-      "description": "Up 42.91% in a Year, Woolworths Group (ASX:WOW) Stands Out on S&P/ASX 200? Kalkine"
-    },
-    {
-      "id": "8dde5c8866e119c2",
-      "title": "What’s Changed at Santos (ASX:STO) After Its 42.23% Yearly Rise in the S&P/ASX 200? - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPREZzc2lJbTVHT3I1Uk1jSGtJdmdMWGJoc0VwMjFZWmlyZm5vdzRZVGo1MUc1dHZ1TmdCQ1JIU0FCWnlrN2VIVmk5REllaGMwallJOTZ1bDJzN05EV0VLNnNfcnZyclRyVFpSdEMzbHpqejI3WXpEOWd3UndEVF83M1F3M2E2aGFFOU9KcUlIWFA5dThaQXFuZWpTc25IWkRzSjRkY3F2bkJFeGpXYUE?oc=5",
-      "source": "Kalkine",
-      "publishedAt": "2026-12-06T12:23:00+00:00",
-      "category": "markets",
-      "official": false,
-      "description": "What’s Changed at Santos (ASX:STO) After Its 42.23% Yearly Rise in the S&P/ASX 200? Kalkine"
-    },
-    {
-      "id": "61259f8cdc63f75b",
-      "title": "S&P/ASX 200 Year in Review — Woodside Energy Group (ASX:WDS) Advances 31.43% - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTnlZcm05VWxOTWhqNnlzN3FqVlA2SU90R1BqZG00RGQ3N1NhaS1lSFdnOTZXT0E5d1RHZmxOTGlhM0tQeWFtbmVSRnZLY2FmaHZUdG50Wm1XenVnTUhnTG5aclpndkpWbExyU2VzRkFLWFhXTzRKWTlKczJuV3owckRNN1E1NnBONTZ6Y1owUnYxMl9rMnRSeDd3LTE0WUdUaVpuVw?oc=5",
-      "source": "Kalkine",
-      "publishedAt": "2026-12-06T12:23:00+00:00",
-      "category": "markets",
-      "official": false,
-      "description": "S&P/ASX 200 Year in Review — Woodside Energy Group (ASX:WDS) Advances 31.43% Kalkine"
-    },
-    {
-      "id": "eaf86dc1a7965594",
-      "title": "Aristocrat Leisure (ASX:ALL) Shares in Focus After a 15.88% Yearly Rise - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWmdrWFdyal9rVnhzNzgyYmFPZ1VkYmlKenZYQUZVY3YyNUtLUjJleXM1SHM3aVlfUE5OdDdmQ1RqTFpWdmNHbGhpb2V1LUZieGRxX2lRcE1qVk1tODJlaFVwcWtLTVlMeUxZZk1VU1pPZEo5MlluVk9ZZm13UlZTeHAtdWhTYWZKMU1IOW40b2dKZF9oRkVOZV95NzhqWEtKcmhNbTl3?oc=5",
-      "source": "Kalkine",
-      "publishedAt": "2026-12-06T12:23:00+00:00",
-      "category": "markets",
-      "official": false,
-      "description": "Aristocrat Leisure (ASX:ALL) Shares in Focus After a 15.88% Yearly Rise Kalkine"
-    },
-    {
-      "id": "a1dbf4039d31ac34",
-      "title": "A 28.29% Yearly Jump and a Copper Investment for S&P/ASX 200 Miner BHP Group (ASX:BHP) Gains Investor’s Attention - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPN1o0bWE4MGhEb01wd2VqaXlja1FfZE00Slo2QjZJcmJKSUpkRF9MSlVvcG5tdjhQX0ZXd2U4TTllaHRianl6N2N1TVM5LVFKUnJKWlZWY1VEUjBlNnNmUEJIUDFnSUJKNmFIa19MM2xzRWlIaTUza2NQZ3ZVVjlFZTF0R1A3R2Ewb1NyYmZ6LVUyV20wVXlXUENXQzZoLVNxb3F3cGlZSFpjVGdSck1idkJuYnI0VVZpM0I3eVJZQVE4bi00X0hheWV0VmNNOEFKTjlxMHZZaw?oc=5",
-      "source": "Kalkine",
-      "publishedAt": "2026-12-06T12:23:00+00:00",
-      "category": "markets",
-      "official": false,
-      "description": "A 28.29% Yearly Jump and a Copper Investment for S&P/ASX 200 Miner BHP Group (ASX:BHP) Gains Investor’s Attention Kalkine"
-    },
-    {
-      "id": "53861bd633c4eeff",
-      "title": "Telstra Group (ASX:TLS) and Its 7.57% Yearly Share Price Jump Gains Investor Attention in an S&P/ASX 200 Telecoms Snapshot - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdGJQTXNRNkZVUTRGeUo2RnoyV3lqdFljbzVUYXVPU2VYejVMQlAzR1VBT2RmbEpDc2dfd2l6NDZzLXk5dXRPYmlPSHljOTRodWd3NFN0VXFkWF9OYzRIQzFqby1yOUJURkg0UWlXaW1qaTkxVlFPeFhxNHVpY0plNDBUM3VxMkhsb3hzbWx3Y1o1dWhNam5TVVF2aFRlNVZDVmF6WS1EVW9QMDdJTjVHSXhEMm51R1RlMDRpNjNwdGo0U0I0aXhycDB0U196UDN6R2JSWjQzMGJwUUwyLXVOSldHWEU4bzVnekE?oc=5",
-      "source": "Kalkine",
-      "publishedAt": "2026-12-06T12:23:00+00:00",
-      "category": "markets",
-      "official": false,
-      "description": "Telstra Group (ASX:TLS) and Its 7.57% Yearly Share Price Jump Gains Investor Attention in an S&P/ASX 200 Telecoms Snapshot Kalkine"
-    },
-    {
-      "id": "3ddb5f97c05b1823",
-      "title": "Beyond the 23.95% Yearly Gain for S&P/ASX 200 Stock Macquarie Group (ASX:MQG) - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORkVmbVFVZGpxNXdwaFJ4ZFZoV3VLRHo4dUgwdU5qTGRTeWdMckhzeFFxbWNSUUhVQ3JDcEYtTDBuR0pCNlhRZXZaMzZRZUxxRlJXdDZJN2xPcWZvaWVmS2loUTRJcThXajFTempaQXA1Q0lmclZTWmRWckdiZ1M3eXNGV3JSaHhQMGtTeHlpUWJHQk1kaHNkX0s2aUZxZHBLMWVyWWMxdUE0MGlt?oc=5",
-      "source": "Kalkine",
-      "publishedAt": "2026-12-06T12:23:00+00:00",
-      "category": "markets",
-      "official": false,
-      "description": "Beyond the 23.95% Yearly Gain for S&P/ASX 200 Stock Macquarie Group (ASX:MQG) Kalkine"
-    },
-    {
-      "id": "e8fbe9bb19d9a08a",
-      "title": "What Follows the 15.35% Yearly Gain for Commonwealth Bank of Australia (ASX:CBA) in the S&P/ASX 200? - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUzJiMi01OHBZN1FBQVdnMHhKZl8tU1ppcjV0dmttQjJCYWphR29zVHQ5aW9XSzdOY2Y2X3d6bzBMeWR1TVNycDdQUTRIYTZ1WndRSEhTa2VDc2hMMEJoMzRGaG12RGI1ck5kZWg0cFQxNHIzX3hfQlNDMnd4Qm5HSjFBYzE5cEFBSEt5M2NobzBkRlZ0Z0dtWTJQc0pNTm9COHNEZHpiZ08wVmJnMERaV0NhM0Y4UFRfYzRaUFpHc0FLOEZBSkhCMzVn?oc=5",
-      "source": "Kalkine",
-      "publishedAt": "2026-12-06T12:23:00+00:00",
-      "category": "markets",
-      "official": false,
-      "description": "What Follows the 15.35% Yearly Gain for Commonwealth Bank of Australia (ASX:CBA) in the S&P/ASX 200? Kalkine"
-    },
-    {
-      "id": "6105ae5ee658fe29",
-      "title": "S&P/ASX 200 Stock in Focus: QBE Insurance Group (ASX:QBE) Records 52.59% Yearly Gain - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS3VUMGhDNDNuY2NSTGZKRktlX19QSVJBMGsxdmNxOUloenBGRHFLV3FjTTNqRDcxMkJkZWV0T244WHAtM1pKU1dyb2RwYW1TVWVzQUluQUlUNEF5N1VYam14VTVRZUZzaFRJTUtkcTBVWFJlQ2xKR0xuQWNBa2FSSXlQd0FXVWNaZVctLS1IVFpCNVRpUXV1TkxhdGJHWnlNTXVKd091Q1FIWVVWVHMtUnVpQW8?oc=5",
-      "source": "Kalkine",
-      "publishedAt": "2026-12-06T12:23:00+00:00",
-      "category": "markets",
-      "official": false,
-      "description": "S&P/ASX 200 Stock in Focus: QBE Insurance Group (ASX:QBE) Records 52.59% Yearly Gain Kalkine"
-    },
-    {
-      "id": "490ebb2691044972",
-      "title": "Reading the 16.34% Yearly Gain for ANZ Group Holdings (ASX:ANZ) in the S&P/ASX 200 - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNEFVZzhaYUJINWlYSFlLSUhTTG16cEJRWEdsczZrZnZ0emw2WnZKWGp4aUdDd3dFb3BTN0hwRTJ2X01KRzNRZ1NxU015OXA2NXotTjZHTUFZTnN6SUpDR0lBWXhCcDQxbGx1cVFOUWZqWDQyOGlNU3dLMHd5QjZhUl9NMlhhTUVTMTdDcXdWOUlMUDBNbGFiZ09HLXNMRS1lMHllSlgyY1pVV2Q4YWt0Y09MOA?oc=5",
-      "source": "Kalkine",
-      "publishedAt": "2026-12-06T12:23:00+00:00",
-      "category": "markets",
-      "official": false,
-      "description": "Reading the 16.34% Yearly Gain for ANZ Group Holdings (ASX:ANZ) in the S&P/ASX 200 Kalkine"
-    },
-    {
-      "id": "5069763b97202518",
-      "title": "What Does the Ausbil Active Dividend Income Fund (ASX:DIVI) Offer Through Its Active Income Approach? - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMXQ3X2hQbjI3bGxRSkZUUmx1ZDV6dzZ2VHEtM1NhRENjenk2dk1uRTY1dzR0RGVZdlNreHhNbGJwQUUzcllHSDNQRlVBWGE3REtLeVF0WGRjME1DYnNDVTNfMU0zTmwtSmczLS03dW1tT281M0hmQTgzTmhjcDVhRmxoSEJNMHlCOFM3X0xwSUZlTElPd280TzY1MEtGbzR1VzJjSU9JdU1JVW9ONV9FMUhNYkxmN0hEc0NmV0JmNWVMTUtWTzFDRHhMMjRmOHZadmVocmpuWFM4WGM?oc=5",
-      "source": "Kalkine",
-      "publishedAt": "2026-12-06T12:23:00+00:00",
-      "category": "markets",
-      "official": false,
-      "description": "What Does the Ausbil Active Dividend Income Fund (ASX:DIVI) Offer Through Its Active Income Approach? Kalkine"
-    },
-    {
-      "id": "eaf0d0df003293e1",
-      "title": "How Does the Perennial Income Generator Active ETF (ASX:EIGA) Aim to Deliver Attractive Dividend Income? - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbS16c2pHZ2RfcXdSSnpycTR1Vzg3UUZpZTgtdFJWNW82azBGbEpFNkt3U3NBdEpjcGw1R3Zjb0ctOHhjMjZmUTJVOF9JQ05Ja2ZKVlVTZnl3a0VwVmdCQ2h3OUd2WVQwYVcteTNSSE5QcFJJSE1va1VKTWRVR3MyVmh0V3hzNUYxQlkwZjFxUWEwQkZFdEdzRzBGcnZVLUZZSU5PdUdNTERUMjVfbV9yT0ZDMmwwSHo2UmRyN0dTSmtQWXpVanRIUmpidm1nLW9mY2pYcC1vLWk5b09laGNZ?oc=5",
-      "source": "Kalkine",
-      "publishedAt": "2026-12-06T12:23:00+00:00",
-      "category": "markets",
-      "official": false,
-      "description": "How Does the Perennial Income Generator Active ETF (ASX:EIGA) Aim to Deliver Attractive Dividend Income? Kalkine"
-    },
-    {
-      "id": "72ee1b9f4057fa30",
-      "title": "How Does the Fidelity Asia Active ETF (ASX:FASI) Approach Bottom-Up Investing in Asian Markets? - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMWVFcnRZX0tqSW9lMWZody1Tek9ORnVIbU41WmdMQU5kaDR2LW8xNEQxcjNzcU93bGxfLUdZTnVMR2ZtZ3NhbEkyVjdUdjNRY0JOMG1jZFFRckdtX1JVSmhvWGhyNmJnUDdBVlliaS1kaWhDeno0Q2l4YUxtb0paYXZXODZ6N1FVanZRZXRGUzNXLTJDaEIwLVZWWWo4YzlieWltR2JSXzI3Vkx5R3FTaGR1cjFsbzRQVHJKZHFITmpSMzJPbDVidHdLTXZPaktqS2R3?oc=5",
-      "source": "Kalkine",
-      "publishedAt": "2026-12-06T12:23:00+00:00",
-      "category": "markets",
-      "official": false,
-      "description": "How Does the Fidelity Asia Active ETF (ASX:FASI) Approach Bottom-Up Investing in Asian Markets? Kalkine"
-    },
-    {
-      "id": "f0e583241e0c0cdb",
-      "title": "What Does the Perpetual Diversified Income Active ETF (ASX:DIFF) Offer for Fixed-Income Investors? - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZmloUzhEVU94RXFkd3RIZzNTcUMyU2VXVzVDYV9xXzBIbVdXY01tLWp3Uk5aTzk4X0c4bFU4VkdLOG14ekJCSUVoTGF0eUlfa3lZWXdxRlZNTHZrdVN2TldPSm1fYnBnbVRaU3NkSU1QSFJKY0dXS0N0MDd6dkx6ZHJEMUYwU3dENURHc01JWmQ1YmlXYXpPYTE2SjJ5UnpPbkcteWpFTnY2bnBYVHVSMHdibkY2VUY4Z01UOHlsV3Rud0lEc0sydTJpODlJbFFpWUtYdVA0Yw?oc=5",
-      "source": "Kalkine",
-      "publishedAt": "2026-12-06T12:23:00+00:00",
-      "category": "markets",
-      "official": false,
-      "description": "What Does the Perpetual Diversified Income Active ETF (ASX:DIFF) Offer for Fixed-Income Investors? Kalkine"
-    },
-    {
-      "id": "5b1861fdcb095d20",
-      "title": "Wesfarmers Limited (WES.AX) stock price, news, quote and history - Yahoo Finance Australia",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45eWNXNXZSODdWWVJieVR3REhla1JJcUVvV3loU3loQjEtaE5tdTc5Tl9vSEtvWlBMcFRJV0p6aWhObnlOTlZJZ09Mb3AzUnVhNXZfNA?oc=5",
-      "source": "Yahoo Finance Australia",
-      "publishedAt": "2026-12-06T11:06:35+00:00",
-      "category": "companies",
-      "official": false,
-      "description": "Wesfarmers Limited (WES.AX) stock price, news, quote and history Yahoo Finance Australia"
-    },
-    {
-      "id": "1a40ff2bcc4d50b2",
-      "title": "Beetaloo Energy Australia Limited (BTL.AX) stock price, news, quote and history - Yahoo Finance Australia",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPOVFOSnlXZDFXWDNUQVAzM2FXWEFjSTJUQ0RmY05IcGlnRV9jVENuVzdMeWtZN2dGTXpTZGlwaXEwVWYzbG1tSzRSeWdjTE92dVM3TQ?oc=5",
-      "source": "Yahoo Finance Australia",
-      "publishedAt": "2026-12-06T09:22:33+00:00",
-      "category": "companies",
-      "official": false,
-      "description": "Beetaloo Energy Australia Limited (BTL.AX) stock price, news, quote and history Yahoo Finance Australia"
-    },
-    {
-      "id": "12c229e1069f1aea",
-      "title": "Electro Optic Systems Holdings Limited (EOS.AX) stock price, news, quote and history - Yahoo Finance Australia",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBFSzZMempxUEJXOWs0Z2xuaUhUY3NPbmhMelZnOVBCYko4OHpFbk42RmRJSDBxQ0lRdVNCcUJBcmhSMENpdmJMUVJBYkxHX2ZsMzVMTA?oc=5",
-      "source": "Yahoo Finance Australia",
-      "publishedAt": "2026-12-06T09:20:48+00:00",
-      "category": "companies",
-      "official": false,
-      "description": "Electro Optic Systems Holdings Limited (EOS.AX) stock price, news, quote and history Yahoo Finance Australia"
+      "description": "Top Democratic senator Chuck Schumer announces 2028 retirement ABC News & Headlines – Australian Broadcasting Corporation"
     },
     {
       "id": "e68fdc1a6590cc79",
@@ -293,26 +303,6 @@
       "description": "Aussies warned of 'fundamental problem' after borrowers cop $6,500 hit in 2026 Yahoo Finance Australia"
     },
     {
-      "id": "4cf6d87c53cb60e2",
-      "title": "ASX eyes record as Wall Street whacked by AI jitters - AFR",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNlJsclowV3JGbmNRSkNVR3lzQVlCTm9ocHVVczF1M0ZnU1lpdC1jd1V3bHE0WWhwVVVtcGhIMndyNXJRMTUyUm80YVVQd0NDVll1Rm5hWlBvcGdDTEJyNkNhMDNnbFpXdVpMaU5USmsyQ1QwUnNpMmxwbFNUMm12bzJTTHNnZnZ2T001MjhiN2R2UFIzQnZMLVNTbmEteVZoUlFQdFVFTXFjdm1lQ085cg?oc=5",
-      "source": "AFR",
-      "publishedAt": "2026-12-06T00:53:00+00:00",
-      "category": "markets",
-      "official": false,
-      "description": "ASX eyes record as Wall Street whacked by AI jitters AFR"
-    },
-    {
-      "id": "133899ffd6939f18",
-      "title": "Australian earnings preview ASX - FOREX.com",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRXpQbEFDSkJUTXhHc01LWUt4cEtvaUl4cHpFQVNlOGlvWVdTMnhhdW1EXzlyQ3NDZ3lJMmU5REJCSE8xbzIyWGJManI0T09yQXNUa0I3VlJ2LU5qVzYwejJKemxCeEF4aFM2Tmdham5Tem8xTlR4NDJNdlZZVmkxbQ?oc=5",
-      "source": "FOREX.com",
-      "publishedAt": "2026-12-06T00:12:26+00:00",
-      "category": "companies",
-      "official": false,
-      "description": "Australian earnings preview ASX FOREX.com"
-    },
-    {
       "id": "65fff174a58f99be",
       "title": "RBA FOI documents reveal financial contagion fears - ABC News & Headlines – Australian Broadcasting Corporation",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRWpqWHF3VTRYUm14UFNsTnJGX2JJc0VnSWRTMUxTM21EaGtFN0JCVEQ5c2FrOTAybXI4dVI1R2lRVFd5c3FIYzNPSUdkQWNKa2s1bXdnYWlhWVFpRjBsM1JkUlhBQmRXRTBWNTNfalpIT0EyNGE0WTJVWlRHZFRCM1B4ejBCT0RaVnZaVm53b1o1OURodG5iZ29uMnp5UQ?oc=5",
@@ -333,16 +323,6 @@
       "description": "Wealthy retirees ride $152 billion superannuation wave as Aussie divide sharpens: 'Supports consumption' Yahoo Finance Australia"
     },
     {
-      "id": "1815023e72960473",
-      "title": "Price to earnings ratio of Solaris Australian Equity Income Plus Ltd. – ASX:SET - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWGxreWkyXzhqV1REbTd3RFlsd0xDdk1aZF9XOHRhbDVWRFZiRGN4TmVzbDhnR2d3NTZKNFI2dkJ4VzJlZnB6T2tTQmd5SExsNTZ0TFdBdWxrakJhcGIyVkp5eGVBc00zZnUxbXF3VVR6aktiRmZ3OU5iMHllamJkQk5aVXhRTUVjczBTb3lnN0FHbTVGVy0w?oc=5",
-      "source": "TradingView",
-      "publishedAt": "2026-12-05T13:24:36+00:00",
-      "category": "companies",
-      "official": false,
-      "description": "Price to earnings ratio of Solaris Australian Equity Income Plus Ltd. – ASX:SET TradingView"
-    },
-    {
       "id": "9b828f2558d90f7c",
       "title": "Australian inflation rate predicted to dip below OECD average in 2027 as real wages increase – barely - The Guardian",
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSVlOemUtald4RWIxWFBjRFVrMFZJTG12ZmhTMThmRjhLRy1kNERYa2h2bklQeDk0bEwtMXAtenAwdWd5V0RhY1NGekV5YVNjdGZQSWw1bDhKUlhnWGtZa0stMkxtTWFiYlh3emJTZGlaZm9zNnFzYW1TUTQyazgtalc5YXFka0pvQk1UY2xGMGg2N0VuQzdDRV9VOVVlQ2R5ZkMyVml5MFIyRHA0dFg4M0JnMndsQklVVVRPS3ZhZHhLYTRmajFpbDBMQ1lMbHBZLVJ6MWx0LWlzeGJaa3plU2F3?oc=5",
@@ -351,166 +331,6 @@
       "category": "economy",
       "official": false,
       "description": "Australian inflation rate predicted to dip below OECD average in 2027 as real wages increase – barely The Guardian"
-    },
-    {
-      "id": "9b999640d03623c9",
-      "title": "Solaris Australian Equity Income Plus Limited Earnings and Revenue – ASX:SETN - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5nVFJSTFZlTzZ2UmR3MnJqczRKa3B2UG15OW4xTzBzMXgtWF9GSXZIelk4aUpJblpOWVhXLS1YS3Y0VEVKZGR1UmdpNjdmWTdEQ0I0MHpzc0JtM2tEcW44TkVMRmdlMElJNUg1bFdfVVlpWHM?oc=5",
-      "source": "TradingView",
-      "publishedAt": "2026-12-04T21:14:26+00:00",
-      "category": "companies",
-      "official": false,
-      "description": "Solaris Australian Equity Income Plus Limited Earnings and Revenue – ASX:SETN TradingView"
-    },
-    {
-      "id": "d3613d3d61806a46",
-      "title": "What Does Echelon Resources' (ASX:ECH) Profit Result Mean for Its Palm Valley Drilling? - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbEJ6Wjd5NkdBY3BpU1lnRkg1WTE2RDVCaUdWMkQwZFZoOGZyT29pdmx5cGo5aGpvWUM4OW1UZWFmR1JhSU1RT1RBZTNHUTVpNXJCMkR4QzFrbVZNUHBBclNTYUo5RDg1aFgyNENIanVjd193Qmk3ZE5vZm1yLVR4RWJfejZ1LTRkS1hRckxsTUtIcVNDYzJpYU9FeUZFN2p6RmNwWVRWTnFzWUxETFBEeTRwTk9lYXFO?oc=5",
-      "source": "Kalkine",
-      "publishedAt": "2026-12-04T16:49:00+00:00",
-      "category": "companies",
-      "official": false,
-      "description": "What Does Echelon Resources' (ASX:ECH) Profit Result Mean for Its Palm Valley Drilling? Kalkine"
-    },
-    {
-      "id": "853c4f699e837fa1",
-      "title": "What Does Solaris Australian Equity Income Plus's (ASX:SET) Upcoming Dividend Mean for Income-Focused Holders? - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNY0h6Q05FU3l3TkFUYUVndlJ0RkJTLXVYR3N3Z1pOMVA3WkZoYURXdFZQQVpRaHczRWhDRGlWdS1lcFFVd2VfdS1DSHBma3JYMlhyMmQ5b3pQYndFaUtqRUROcWR2RHg3XzQ3Q1BxOTZaRExBeU4teDVDZjNzakN4VmxITmZRbUJpdl9sandRYW1CTE9JdzduMk4tNElJc2ZWRDNuM1FYWjlfNk1UbFhJM3dtbWh5aDdQd3RydVBudmtWeldrVG1ra0xOOHRLLWJGNzNxY1hJRk1kTndLU293eEJFN1hJQ09vS1hha0Zpcw?oc=5",
-      "source": "Kalkine",
-      "publishedAt": "2026-12-04T10:37:00+00:00",
-      "category": "companies",
-      "official": false,
-      "description": "What Does Solaris Australian Equity Income Plus's (ASX:SET) Upcoming Dividend Mean for Income-Focused Holders? Kalkine"
-    },
-    {
-      "id": "d7d50d788d4b39e7",
-      "title": "What Does Computershare's (ASX:CPU) FY26 Result Mean for Fee Earnings and Margin Income? - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYzk3Qlg1SWotbTFheHg0a0pUb1h6T2dBSXdlVjd6NDRXYXdMakNFX095MGRwelh6Sm9ydjJJVTk5enZFMGpLWXV4WVU4YVYxRUlCS01SWWxpQ1kzcFlEbmh0ZUVCemJ5LVBhTE9qZjMyQWxRc0hubUNHWkJQWWx6LS03TGphMEpIcnFNRnczWjBJSDdpY2NaNkFQbHZkdlpQclZ5V254Nkw2LVRudTZ4Nms0OUNBbnM3RldkMUxB?oc=5",
-      "source": "Kalkine",
-      "publishedAt": "2026-12-04T08:58:00+00:00",
-      "category": "companies",
-      "official": false,
-      "description": "What Does Computershare's (ASX:CPU) FY26 Result Mean for Fee Earnings and Margin Income? Kalkine"
-    },
-    {
-      "id": "97c8bb64ff47d2f3",
-      "title": "What Does Embelton's (ASX:EMB) FY26 Profit Rise Mean for a Small Flooring and Noise Control Business? - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZlNQR1kteU1MUUtCNkNTT2tnSEo5MnlMYUc5Qi1lYWJaQWRxZFBTRjRCOG56SGx4aFdmaFJ6XzRoSXdXYlptb3dNdW8tN01yX2pyMjBERGxyUmtGSjczNnRkekpLd3dvWlp2WU0wZGR4eDlMd2JtS25naEpZUk1oYVBPbFB2LUVRdm9TOW80OXBYVmh3aUhHM0gtVFYwLUNQRnBIVjI5cFBPRFJHaDlRdVpCZXlLSWNES2QzNkJQMjlaS1RYcElITUxkdG9rTF9LdmFPNnFVa20?oc=5",
-      "source": "Kalkine",
-      "publishedAt": "2026-12-04T08:58:00+00:00",
-      "category": "companies",
-      "official": false,
-      "description": "What Does Embelton's (ASX:EMB) FY26 Profit Rise Mean for a Small Flooring and Noise Control Business? Kalkine"
-    },
-    {
-      "id": "a85c04c1d97ecdfa",
-      "title": "What Does AMA Group's (ASX:AMA) Record Revenue and Return to Profit Mean for Vehicle Repair? - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWWNJbWswVVdUNXJBTC13YUJxNk9ZM1NSeFVwWWRLeDRrN1RUYU53VXl1S3VBeExGSTV3VFlYeW5qSFRYd1ZIMjVsS0ZlbUFLWWJSTVU0WE5hQzJLbERUYTl5WUVZcWh2cnRlTElLWlZveU4wUFg0Q3VWZ1pyWks0X1FELV9JMGpDdE12X2dwRGROOERkbVpfWmRIRW82ek9EcDJzM2YzYzREUEJBcG45VEZHVC1vdUtnNzZVODl4SXdkUThXcm1mM2NyaFY?oc=5",
-      "source": "Kalkine",
-      "publishedAt": "2026-12-04T08:52:00+00:00",
-      "category": "companies",
-      "official": false,
-      "description": "What Does AMA Group's (ASX:AMA) Record Revenue and Return to Profit Mean for Vehicle Repair? Kalkine"
-    },
-    {
-      "id": "aa9beaa3bbac3fae",
-      "title": "What Does Ariadne Australia's (ASX:ARA) Latest Annual Report Mean for Its Net Tangible Assets? - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTUc3bWZPZko3Q1lGUUd3UUxOVmtEbHlQZkgzQl9ZUGthNWEzemxrNUsydHJ3WDhES3BFS0d1YlRwSVd3QjVKYXhybnE0VkgzMi1NbmtRUTNvaFBwQUt1WFFJejZodHRldGJZYTJ4RTl6R29WOU9ldHdiYmxOQnFtckxZV2w0ak03ZV9uMkVCbWR4UkZGZUZfdFRYd1lKY0NzazNPUVFEZEI5b2xVdE9hNDRVNWk2Q0Vydjh5dVdacWZmOEllcmc?oc=5",
-      "source": "Kalkine",
-      "publishedAt": "2026-12-04T08:52:00+00:00",
-      "category": "companies",
-      "official": false,
-      "description": "What Does Ariadne Australia's (ASX:ARA) Latest Annual Report Mean for Its Net Tangible Assets? Kalkine"
-    },
-    {
-      "id": "a7bb56bf8d4e27d1",
-      "title": "Zip Co (ASX:ZIP) Maps a Nasdaq Demerger and What Australian Shareholders Could Own - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUnBEaWxmc1VMZ3NWdkY5VEVJQzZuV0JOQjl2bjZfMVRRZTg5WVFDa0VNbkZOa096b3R6cWt6U256OEVtZXZGQTI5QUF5TzlwX0RIX3ctemhYZmJpcWNvMlZXYjBPOERuSmxoendoNFpwN1ZKYzIxaHBmQ2plS2dYdnZaWHFpTXp6M2hJLWxlYVVUY0NRa3FhNFMxdXliLXlhMXZzTkhTYXJ6dWFWU3k2U3UzSXFiSUJi?oc=5",
-      "source": "Kalkine",
-      "publishedAt": "2026-12-04T08:39:00+00:00",
-      "category": "companies",
-      "official": false,
-      "description": "Zip Co (ASX:ZIP) Maps a Nasdaq Demerger and What Australian Shareholders Could Own Kalkine"
-    },
-    {
-      "id": "4f90483932ff1b15",
-      "title": "Australian Finance Group (ASX:AFG) - Stock Analysis - Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZVNkMTAza0Zub09OaUo4RHBWd1BqeVdaV0pRUHg3YmRMbUVWVFZZLUxQYi1ObmNYOUpiY1hNV19scmZYZ183Vk9PT3VzSmsxbzdSaUNTX0lINXQzcjBqV1ZnM29LQXByRW5GOV9BbExRUHk0aXlqVDFHLWdfUVEwd3h5cEtwYkRUdUYwZTdzWDVNNGkwTWQ1WnB3?oc=5",
-      "source": "Simply Wall St",
-      "publishedAt": "2026-12-04T08:00:00+00:00",
-      "category": "companies",
-      "official": false,
-      "description": "Australian Finance Group (ASX:AFG) - Stock Analysis Simply Wall St"
-    },
-    {
-      "id": "7bd3dbc00af7edc0",
-      "title": "Commonwealth Bank of Australia (ASX:CBA) - Stock Analysis - Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMFd0MVhVMlNtcjVIZEIzSXRnc0tmYmZHWVZmalZXZ21TV0xsUV8xTWE3NDVyaUxJcWVhbVpkZDdpWFhHUkVzVWdHSDl6THpxejhGMG1sc0VaQUNoTDVVY1hRa0VaN2J2ajFqVUkzYjRqbXFxY01RT0Q1OXlUNGNDTEhzOEI1b0tpYkpV?oc=5",
-      "source": "Simply Wall St",
-      "publishedAt": "2026-12-04T08:00:00+00:00",
-      "category": "companies",
-      "official": false,
-      "description": "Commonwealth Bank of Australia (ASX:CBA) - Stock Analysis Simply Wall St"
-    },
-    {
-      "id": "90e373feee8d820d",
-      "title": "PLS Group (ASX:PLS) - Stock Analysis - Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9RRlB3TmFHcXY3cEY5WnRzaXRSdHNLZzNTVnlQQjlBb3NKNTlWM2Mtb1pNWTNUR08xdHl5RzdCREJxSUl0WWpETm1VdV9kTzFxSmxyM2R6ZV9KWEJSS3hGNGxrUW1VdnliRk1yZ1RHQUVWYzBy?oc=5",
-      "source": "Simply Wall St",
-      "publishedAt": "2026-12-04T08:00:00+00:00",
-      "category": "companies",
-      "official": false,
-      "description": "PLS Group (ASX:PLS) - Stock Analysis Simply Wall St"
-    },
-    {
-      "id": "369c5b0fd39298e9",
-      "title": "Zip Co (ASX:ZIP) - Stock Analysis - Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYXNkdExIcGd2ZzVMQ0dOeDQtaEJVTVBYd1hoSFkyb21jSmJKMjFncXVDVGlJUFB0UnE2aFZvZVRBMnhlRnVEb0xuRDJZNHl6cmVDc0w5MHhnVS1keURoREZKSUZYZjhTZXNCc2h4WlRVTDVReXJxMmtDWFNOczUwRFh3?oc=5",
-      "source": "Simply Wall St",
-      "publishedAt": "2026-12-04T08:00:00+00:00",
-      "category": "companies",
-      "official": false,
-      "description": "Zip Co (ASX:ZIP) - Stock Analysis Simply Wall St"
-    },
-    {
-      "id": "2be3259cd71994d9",
-      "title": "Pro Medicus (ASX:PME) - Stock Analysis - Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvZjdLemZwcDBtM0N3VWpfY3dRQ1FWTTgteko5bGlSRVdPTS1vR1VFMEZWMDN0RXhDbkphclpLdkFscTloVWxwbVhtbXhoRUV0VVhpcHB0aDRYYlVXeHBtcWxzME5nZTBTalg0OGN1blpRR0tycnNZaw?oc=5",
-      "source": "Simply Wall St",
-      "publishedAt": "2026-12-04T08:00:00+00:00",
-      "category": "companies",
-      "official": false,
-      "description": "Pro Medicus (ASX:PME) - Stock Analysis Simply Wall St"
-    },
-    {
-      "id": "f5efdae15ae207ab",
-      "title": "Aeris Resources (ASX:AIS) - Stock Analysis - Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Ec21WSFdMcVpOQ0VSeGVDcTBzUXljRGVWZVhlNnd2elJldU1nSVBFak41UDNYV2ZCeDRTU2tabmdTbnhVOTlRdkhKT0ozM0hBMnYyMFRFcllDVXM4VW1QblNYYkNoSFo5X0tCQ2RySWNuTjNfbm55YUFjbk8?oc=5",
-      "source": "Simply Wall St",
-      "publishedAt": "2026-12-04T08:00:00+00:00",
-      "category": "companies",
-      "official": false,
-      "description": "Aeris Resources (ASX:AIS) - Stock Analysis Simply Wall St"
-    },
-    {
-      "id": "23a555d3b58f2f28",
-      "title": "Why Australian Agricultural Company (ASX:AAC) is back in view after Wagyu beef prices lifted it to a record half-year operating profit - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPS2c1a3FoSm50VllhZ2hRNFNWdUI5ZE9URkg4aF93LVJ2M2dzbmxXb05PZWVqRjRmOXhrdV9hVE1RNEUyVFJTVEpDUzhOd0lIdDEwcnREZE1qZU1QYlVIUndIN2V2VGVYR3ZmR0pDUmd6UXRnSmhRME0wYU9uM1hYdW1DbGd1cWZkWGdJUE9YWUMxclhhbFpZSEM0QXFON1lkVDJNWm41ZmhleTZFY0l1Z1NlWHB4ZlpHVXQ3Z0lOUGNDQ0pjYzhKNFpReEV2OUcxNmlmUUc3UnZuTVA5OWNqTW5lcGNQcWVGUHJHYTlYWHp0LWRhRHRyVzhNREc?oc=5",
-      "source": "Kalkine",
-      "publishedAt": "2026-12-04T07:08:00+00:00",
-      "category": "companies",
-      "official": false,
-      "description": "Why Australian Agricultural Company (ASX:AAC) is back in view after Wagyu beef prices lifted it to a record half-year operating profit Kalkine"
-    },
-    {
-      "id": "80b50b17959e64a5",
-      "title": "Why AUB Group (ASX:AUB) is on the radar after it lifted the floor of its FY27 profit guidance - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPa1BUZ0Q4S1RPSk1NdExieXVKd2x3b1NodTJJWW1ULTNWZ3NzUm0xMVdPSjY0VkhRQkwwUEJFYUxSRmpDTmxwNy1fSmtYUk9taGR3dU1oUldyZWFxTnNQeXJnYlVjS2w1dDNtVkxMUHRxWEhuQlc3ajhFeE1KVGRJU281NXJGcHhFZ28tOWNkbDR0cS05M2tCOGZ1UUtGLVVrVVM5SkRIcnhMMUNUdEV5M1VROXNPRWVJVWdSY0pPbkFsNE9acFBj?oc=5",
-      "source": "Kalkine",
-      "publishedAt": "2026-12-04T07:08:00+00:00",
-      "category": "companies",
-      "official": false,
-      "description": "Why AUB Group (ASX:AUB) is on the radar after it lifted the floor of its FY27 profit guidance Kalkine"
     },
     {
       "id": "8692aae31482a01c",
@@ -551,36 +371,6 @@
       "category": "economy",
       "official": false,
       "description": "Will the RBA raise rates again? Australian Broker"
-    },
-    {
-      "id": "7a620fb8f3499ef2",
-      "title": "Cleanaway Waste Management advances 100% takeover deal - grafa.com",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOU0FEM1JIQzZIT1paaG84TkVkQ3g5bUFpR3M1UlB1NmI3UWgxSUxzWUlwNG1mVlk4RnRhMmZ0X1J4dzdlZmxnMUYtNHR1dnUzT0pqMGJBOG5pQWxNMGZfaVhKbzZQWFJ1Zm5WQ3NsUGNGZ21BVWFobTlxX1VjWFFhTnlSNXRHTGkxTlRud1ZES290emlXel9LR09QU0tSN1lyX1F6dF9RSzA1V0pyb0JPaUhfZGtBTnpWcjc0aTY3cW9CNUIxS1NWLXZ5dkROOWxoaTZhblY2MGJuU2s?oc=5",
-      "source": "grafa.com",
-      "publishedAt": "2026-12-03T23:59:39+00:00",
-      "category": "companies",
-      "official": false,
-      "description": "Cleanaway Waste Management advances 100% takeover deal grafa.com"
-    },
-    {
-      "id": "9997dc3ed67cedae",
-      "title": "ASX Preview: Australian Shares Set to Open Flat on US Fed Rate Hike Bets; Monash IVF Group Reports Cyberattack on IT Systems - Yahoo Finance Australia",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcE0yQTh0NVRBR0RLVVRWQUw1b21YOTg5eGM0NEJ3QWNGck8tYkxwYTJyZmloRTNySjU0Wm0zeUdhUDhNRTItQmFXeWcxRG1CeERZUDRuNG5NRGFkV0NvZFRrYklMb1lpdkhwNHpzcEwzUTc0QXZyTHVvdl9zVDdxVXRXb2tXRjhZUmc?oc=5",
-      "source": "Yahoo Finance Australia",
-      "publishedAt": "2026-12-03T22:53:29+00:00",
-      "category": "companies",
-      "official": false,
-      "description": "ASX Preview: Australian Shares Set to Open Flat on US Fed Rate Hike Bets; Monash IVF Group Reports Cyberattack on IT Systems Yahoo Finance Australia"
-    },
-    {
-      "id": "dc52e1768123356a",
-      "title": "Top 5 Australian Mining Stocks This Week: Evion Group Jumps 70 Percent on Expansion Update - Investing News Network",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5sRHJHR2pjb1lqSFJGTDRPa1dDRUdfNkNRcTN3Qk9WVnJVbWNCLUVXeW8xYjN1MTAzVHgyczVUNndiVHlLLU1pYlVMcnZqRjRGSGJwX3F5MHdhanJZWXc?oc=5",
-      "source": "Investing News Network",
-      "publishedAt": "2026-12-03T22:00:00+00:00",
-      "category": "companies",
-      "official": false,
-      "description": "Top 5 Australian Mining Stocks This Week: Evion Group Jumps 70 Percent on Expansion Update Investing News Network"
     },
     {
       "id": "dd4298e638949595",
@@ -743,6 +533,16 @@
       "description": "‘Overly dovish’: Bond funds warn RBA could still raise rates AFR"
     },
     {
+      "id": "37ec488dd6ada59b",
+      "title": "Scam risk higher for sector - SMS Magazine",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kc2ZtZHRHTUxCR3QwSXh2a0w5dzdhVWRBUHk0VnlNZkFmaGdfV043d0Iwckg0MGFnSVFmdzU1dko5S1VvdHVGM1ZmN2hZSXhNd194cE5IbEhhS0RDZHp0aWFlVmRYVDcwUGJLaWZPLXpuS2JvMUVyYzNfNA?oc=5",
+      "source": "SMS Magazine",
+      "publishedAt": "2026-12-02T05:06:04+00:00",
+      "category": "super",
+      "official": false,
+      "description": "Scam risk higher for sector SMS Magazine"
+    },
+    {
       "id": "ca547a9ff5433448",
       "title": "Falling house prices could bring property investors back - Australian Conveyancer",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVERCTDlaT3M1WkUtNEU2aUJOYXE2LVNyZGJ4U01HZ1FoTVJ5R1hMVFFyRGM3YmNSdTFJUEpGY3dDeVhMc0hMZHlndUQyNUR3Nk4yNWE4WmVQYmU4d0FZMUt4c0c3elBYSjJ1cnJTbEJlOGRvRGNjUno3VUg0RDROd0xwTGwzZlVtWlJHaWpVcTFlYV9lQWpTU3hSTXJQc2s?oc=5",
@@ -803,6 +603,16 @@
       "description": "‘Off the menu’: Huge rate call, new GDP data News.com.au"
     },
     {
+      "id": "afb3260dc792decc",
+      "title": "Why a property downturn could be the best time to upgrade - Real Estate",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVURkd3hPeDJxeldXRF9GWlUtb2lINlZnWW41TXJ2ZmVfM20zdDZsby03cFdaY2phT1pBbTN3U0czUUkxaGhNRHpuZVdUWFk1VlNuX245Y0M4cnhIalNwZm1QdHc1S2FrTFRqc1BibXA4dFdiTk1jRWc1VndFeXh2YzFKODZxRTZGUDhJdG1yM2tCazVVbkx2dA?oc=5",
+      "source": "Real Estate",
+      "publishedAt": "2026-12-02T03:09:58+00:00",
+      "category": "housing",
+      "official": false,
+      "description": "Why a property downturn could be the best time to upgrade Real Estate"
+    },
+    {
       "id": "304f1cf98e843688",
       "title": "Jim Chalmers concedes federal Labor is on notice, but rejects calls for policy reset and gas tax - The Guardian",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNckhaTm1EXy05OHgwUGtVampSZGNwM3c2WXhCeU4yQUtjQndWN3V2RkE5Mlc2dHhfSjV6Z1VvLWZ3MlprYVB2RVp2MndhbXEtYWs0ZnBMeFBEejBKX190N0lEdDBUSHlmV0FOc3FxMTFTTGZyR0N3UHMzbk9hS3o1NjZRTjFYRUpZb2hQM3J4NEVpMExaeVNIc1BOdHlCRXRGWFlZSGNscTFJc1NER0RnTUtsT1N1N2ZISG5KRw?oc=5",
@@ -831,16 +641,6 @@
       "category": "economy",
       "official": false,
       "description": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates CNBC"
-    },
-    {
-      "id": "d1da4b990e6380d1",
-      "title": "Economy 'feisty' in the face of five interest rate hikes - ABC News & Headlines – Australian Broadcasting Corporation",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB1TWRVZHNtaWEyWlJGeHJRaWZ2U2lEWC1fUm9ZX2lZZjhHaFJNaThlamFTd1pIb1lyTHRKZ1o2WTMxc0p2S21HeHBSQUN2NVMzRGFJRjRDcnU2a3RlNDVHeC1YREdaalUzcUhIZHZLY0taYmFPUnY0OUJfQQ?oc=5",
-      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "publishedAt": "2026-12-02T00:39:17+00:00",
-      "category": "economy",
-      "official": false,
-      "description": "Economy 'feisty' in the face of five interest rate hikes ABC News & Headlines – Australian Broadcasting Corporation"
     },
     {
       "id": "34ff2efdf9c313c1",
@@ -873,16 +673,6 @@
       "description": "Grant Hackett on the retirement challenge facing Australia Livewire Markets"
     },
     {
-      "id": "5acec0463bcf20fe",
-      "title": "Australian home prices fall 4.1% as reduced borrowing power limits demand - Australian Broker",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZ0o2bGltcE9FWS1BUC1JUE5zWWFZQTJXWW4tTXVScDJHc2YyTFRYQTNJbXN0NWhSY1lnNWF6VW1zdE4zRktwWEl3aTVMWnV4dTBvUjMtZUpfR2M4SU53eUhmRC1FTTFMZmxPS0kweXNZRzgzZVNNNVVQX3FxeTYxUXFQZ3B2YUs0VmQ3eHlDS21xTFVrYnM1TERBeWhzd09TeGNMSVFQeno0OVVPUWNzSk9rTWhheWs3TE1GWVR1LTBsczFBb2lQQ3FGTlp0QQ?oc=5",
-      "source": "Australian Broker",
-      "publishedAt": "2026-12-01T20:02:37+00:00",
-      "category": "housing",
-      "official": false,
-      "description": "Australian home prices fall 4.1% as reduced borrowing power limits demand Australian Broker"
-    },
-    {
       "id": "f04e68a1049993e0",
       "title": "You may have little choice but to invest in this through your super - SBS",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORlpqQXJqYUdPZU4tWXZLRUotVmgtMEFfU1RHMUpZbWxpT0NtVTQ1RlktMnFRdl9tSDJvMEE3ZEkxUmE1Q0g5QzJuWmRSMGs4YVdHbVZVTlNWYThSaUdBVlpFczBuRU1vdnAwUy1vb1dtM01jOGJBenB6TElpNDlTMDFrWl9BZGxUbHhuRTlB?oc=5",
@@ -893,14 +683,224 @@
       "description": "You may have little choice but to invest in this through your super SBS"
     },
     {
-      "id": "79798da45e5505d0",
-      "title": "Australian national accounts, September quarter 2026 - Westpac IQ",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcWQwbkg2dXVFZnVDc1ZwcGhoY0EzMGtaSHUzLVFCNjB5UHE4b2lMVDNQLTZJS0NkM1ZzX2xkSnhDaEx2b0FhY1FQV05HZkxZS3pZQm9SN0tFOVVEU1pvRUM3djlwS3J6R1lfQ0dTV2ZlV3FxcmF0R1lQQTNBVy16bUloVQ?oc=5",
-      "source": "Westpac IQ",
-      "publishedAt": "2026-12-01T18:08:29+00:00",
+      "id": "57a73be2f405a68e",
+      "title": "Seven charts that explain the rapid fall in Australian house prices - ABC News & Headlines – Australian Broadcasting Corporation",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU1VBUmJxbXBCN184enVKTm1QZFAyZ3lnQnFJXzFYalpLY0lmZUVfcG9mNk9QRmJZYjhwZjRMTkdGWU5wVm9YOWVTUlBqYm54RElfeUJhTTVueFhzWUZmaGV5RUN1RTFzTm5Yam5sbE9oY3VTLU1SS3FxamdoQ01CQ3p6ZXBFRzItaUlUMFRpTXF6akpEQmMtdENjU3g4bm45RXZ0YjRB?oc=5",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "publishedAt": "2026-12-01T18:00:00+00:00",
+      "category": "housing",
+      "official": false,
+      "description": "Seven charts that explain the rapid fall in Australian house prices ABC News & Headlines – Australian Broadcasting Corporation"
+    },
+    {
+      "id": "4e5b3f2d66c08759",
+      "title": "Reserve Bank chief says she has the ‘guts’ to fight ‘uncomfortably’ high inflation - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeEU4X0p5STJVbXVLQmMxdExnVXI3TkN6d2tEYkhYTGg3SUcxdWpTcnZHcG10Sk9Felo3WmFUR0JNeWFSd0RLaW1UOTNveHRjb1dwNm02dU5RSjI1a2Z4YTRLX1ZnTlRhSGUyaVNCdVJMdktPTGlwU0J1S0Y2T0tPck5naHY3QkF0b0xxNmhSU0tzWDYyTzZPQV9EMVotclB5VUZiYXgyZWk1bUctT0h5VlBjQ0JINnBBbUNrMkJ6NktFVXJjXzFhVlNRZ3N3TnV5c3E4Q1NHc3EyVXJCV1hV?oc=5",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-01T10:43:00+00:00",
       "category": "economy",
       "official": false,
-      "description": "Australian national accounts, September quarter 2026 Westpac IQ"
+      "description": "Reserve Bank chief says she has the ‘guts’ to fight ‘uncomfortably’ high inflation The Guardian"
+    },
+    {
+      "id": "c37167e73e81ba24",
+      "title": "RBA governor warns of more pain to bring inflation down - ABC News & Headlines – Australian Broadcasting Corporation",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVVhINU5TQ1FrcE13bUNuTjZJRVNOQ0JoMmNFSXZ4RFVfTW9tb2Z4YlhEd29FbndrTUxsTGYtUWhwNzJCa1JQM3hITThGemJCMmdfbHNldVFUMmV3RUo1OEZsUUM3cGtFUGsyZGdxNEFJajFzQzhaaUhQVUd0RmtKWlY5dFQ3bTN1QTNSYUpTSEwwSGg0MnFtZmd3?oc=5",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "publishedAt": "2026-12-01T09:15:57+00:00",
+      "category": "economy",
+      "official": false,
+      "description": "RBA governor warns of more pain to bring inflation down ABC News & Headlines – Australian Broadcasting Corporation"
+    },
+    {
+      "id": "d439e5a39f5dfa6e",
+      "title": "Australia’s housing downturn has deepened, with Sydney, Brisbane and Perth now more than 8% below their peaks | Latest PropTrack Home Price Index - Property Update",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOaktUYWRqYWZkaGl2TkhHLXZWLVpJcmV5MTl4LWVOOGZ4dW5ZdTFCOEdnOEF1ZHB6ZWVIY1phYlNWSzdBM09nRkgweHZnbHRZYVBRYkJZQ3A3NzBVbzhmTVVpTHRuUng0ZFV5WXZvRko5Qk1FSk5MUTgyNWN0RFc0Wkk0TXBKalpmY0dLZHQ1VWVESmhBcUpLNjEza3djd2NSbjM1eUVnMjREeVF4R3NzNkFMUkprdF9wMHNMdjJnZ3R4ZmJlSG8wWVUwZWwyOENHektoZEZLOWplaXVwczNROEN5cVJlVlZreUNzcm93Z2VibHlsdThNWmRCcjNOd2s?oc=5",
+      "source": "Property Update",
+      "publishedAt": "2026-12-01T08:34:54+00:00",
+      "category": "housing",
+      "official": false,
+      "description": "Australia’s housing downturn has deepened, with Sydney, Brisbane and Perth now more than 8% below their peaks | Latest PropTrack Home Price Index Property Update"
+    },
+    {
+      "id": "1454bec47c11f827",
+      "title": "What’s ahead for Brisbane’s property market? - Property Update",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TWV9TeDg2Njh2dXR4eGVmMDNzVVNudXI5YXJaVTZ4a1VyaTV5dDZGcDVzcm1tNUdDSU1FRjdTbUlyeWFRWTVQcjBHdE1hQmhLX1pSWVAtcXdYQU5zc2xlVm9fVHh5dUN1Zm16MmY4N2hGdlhoR1pF?oc=5",
+      "source": "Property Update",
+      "publishedAt": "2026-12-01T08:00:00+00:00",
+      "category": "housing",
+      "official": false,
+      "description": "What’s ahead for Brisbane’s property market? Property Update"
+    },
+    {
+      "id": "b40b60ba8bae28b0",
+      "title": "Melbourne Property Market Outlook 2025 - Property Update",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QdHg0V21ZUXB4Z2UwUnV0WF9LMVd3d05MbVhuZTA3MmNFVFFGTTZPNGdkdVNrQTE4bjRSSmdBMjVWLW5pVVAwaXpFLWpMNzlteGtia2ZRRWNUdUFUOGJ6UlhDajNmVm16YXlrcw?oc=5",
+      "source": "Property Update",
+      "publishedAt": "2026-12-01T08:00:00+00:00",
+      "category": "housing",
+      "official": false,
+      "description": "Melbourne Property Market Outlook 2025 Property Update"
+    },
+    {
+      "id": "3279e7d15285499f",
+      "title": "Sydney Housing Market Trends & Predictions - Property Update",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56NWx0cGVTQ2dIc051QmJFQWhlUjc1aDRjcmN1S2w3TFdsRHNVZC1LN2pJSFVGYnRzVU9QajdDU3VqaktER3l0NmJ4Skh5NGJhTTYzb0pFU3E0WWJWTzNfNFd0czVvVHBi?oc=5",
+      "source": "Property Update",
+      "publishedAt": "2026-12-01T08:00:00+00:00",
+      "category": "housing",
+      "official": false,
+      "description": "Sydney Housing Market Trends & Predictions Property Update"
+    },
+    {
+      "id": "309f47f2cf9716c9",
+      "title": "More affordable homes mean house prices must come down. This is a hard truth | Patrick Commins - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTFRRVFFGQkp0NVJMTUhYYlhyYVJfZDFkNmxON0YwYkt0a01kRFR1amRwTV9idWJJWUZyN3JTUUE3Tml1TkM3bDNTc0pBMmZrYWRKWmNfeGRYWURjcFlpNEJqR0gwenFHUlp3eXNkT2oyNXJNdVRQQ1hhYTdGeDBnbDZTR0xyU1BMOENCeFdkcnN1X25NOEQxYUF2Y0pLN0taNGd5MlBjMVctME9Bbl9McFdNb3RLYVI1UWtFZkZ3bnlaYkZyYlhJNEd3?oc=5",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-01T06:53:00+00:00",
+      "category": "housing",
+      "official": false,
+      "description": "More affordable homes mean house prices must come down. This is a hard truth | Patrick Commins The Guardian"
+    },
+    {
+      "id": "4cf78e65bba428a5",
+      "title": "Property slump's butterfly effect will be felt across the economy - ABC News & Headlines – Australian Broadcasting Corporation",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbWk1VmRVZ3pZOTE0bVlhUzRQM1AxNUozLVJ2Q3NPWnZ0S1hCYjIzMWRycEFSRlJ6eE45MnhfbkRxSHNFeXNCdzBhNjBUdlBzUmRGdGhpeXNsSk9DZWdFTW1wVWREbWRpUWpHWUdKM0Rta2pIc1VWMnV1X0ZsZl9vRWlnMlNzOENBcFZiQ0FHeXdOaUFXdHdZMHNwZWZyUk1icUt5c0QzYw?oc=5",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "publishedAt": "2026-12-01T06:25:34+00:00",
+      "category": "housing",
+      "official": false,
+      "description": "Property slump's butterfly effect will be felt across the economy ABC News & Headlines – Australian Broadcasting Corporation"
+    },
+    {
+      "id": "cfb5faebbb321c59",
+      "title": "Index of Commodity Prices November 2026 - Reserve Bank of Australia",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbGEzd2tzdURlVm1sT0ROM0VvT0JqdkJIVTZQYkdWUVRKeTZFZHdNUlNoWEk3U2E1N0VuYXYyN2VYMFp6RjQ1SGR4aEhOeGhPeVlwS1cwbW8tUWs5Tl80THZrbGJyMHpzaGhVNjRMbVhIM0d1YXZzWDFUQk1fbmZSMnZsOFdtdw?oc=5",
+      "source": "Reserve Bank of Australia",
+      "publishedAt": "2026-12-01T05:32:19+00:00",
+      "category": "economy",
+      "official": false,
+      "description": "Index of Commodity Prices November 2026 Reserve Bank of Australia"
+    },
+    {
+      "id": "a98f4d4efbb798c0",
+      "title": "Time for a shift in the retirement conversation - Investment Magazine",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX2RJb0tkMG1CamtWX3p6ajJnajVEWU1faHVZVklscUJFWms3VGFiN1pZOUZqZjdsbl9UXzVLQlE3bGJoUXRjRFNiYUF0RjF6dWZ4UnZ4UFc4VzhubVRPcUdobnk4MzZkSDdNRHBZRGFrRXNJSmRqcmxZWDFsWmluQUtybG1DOHBZV2JBbWY2WHBOU29URHowdWpB?oc=5",
+      "source": "Investment Magazine",
+      "publishedAt": "2026-12-01T05:09:41+00:00",
+      "category": "super",
+      "official": false,
+      "description": "Time for a shift in the retirement conversation Investment Magazine"
+    },
+    {
+      "id": "f3846e8ad764cc8c",
+      "title": "Grim sign as Aussie housing slump deepens - News.com.au",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPZDB2cUw1Uy15aVQwVXV1ZHc5cmNvd2FNNXhOSVhidk5aNmJXSGRsTy1nSVo0MnRpcUZiUVdEcVRka1J4YmlsNHQ1M2tkaGI2NG96Zy1DRGNPdlJDSU4wLVVIcnlFQ1psMFhycGhTckxFX1NwdHRJN2hfV2Vzd3lqdkd0YW9NT1FKTVJfa1F1TUlOSVFCdEpMOG1rVjlJQUo3bGJ4dVN5SndQR2txTWVQMTRfdXVQakdtSktRZHNJMUpjYXlIZHd3U1NOY3paNFhLcFZSdDlGMW1pSUFMdTFTZ21YRjFmMkJPcUFlSFczTmZQZU45ODhPeFIyYzZ0OVV6RUJuakZ30gGLAkFVX3lxTFAxRGVTdGFIdGpRZkZIa1pOVWVtdE1LcldtMGY3Y25kUmdWSWlMN0tqamFOM1U5SnJ5NGJtdzRxTmIyd3dtOXFkWjVrZ1d3U2ZUcTFMaER6ZWVvSk4ycTdySVdES0k2R18tYmIwVDNaUEY0QXJqdmF2cV9uOEdxWG5LZ1ZPSkdBRUlHWHAxWjRfMmVYOU04R3BaR0UyQnZlLTVXN1dQODdFRVJONXItVmpXSGhSR05hY3U1NWZlazBwZWFDdk10eV83X0IwVm41S051bi15emJuMHBNSGtaQkdrWkw3UmpqX2NWMHJUUHotZGV2WjB4WlFzNV94VnFtSC1vazhXRXpuOUx4aw?oc=5",
+      "source": "News.com.au",
+      "publishedAt": "2026-11-30T22:13:02+00:00",
+      "category": "housing",
+      "official": false,
+      "description": "Grim sign as Aussie housing slump deepens News.com.au"
+    },
+    {
+      "id": "6735a58a4aa5eaff",
+      "title": "Should Australia slow down the data centre boom to fight inflation? - The Conversation",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWUNtZW9tejlrZTl0Tmk5ZVgxclNPM2hfeGpxeWNXNFQ2ZWxqUW1aWDVRS2tyNzRfY2lrQlVtdkoxNFZLTDFHSkdldUhIR3hjX2w4a3JSQ0tWY0R6VlBsa3hVV0Y5Qy15RTFxelFGQUVHSDVCY2NRX29pRklEMFVpZHpvb1llWFZXYXhLNmFsVmRKMk1CSGJDMldjUnM5MXNVUmM4?oc=5",
+      "source": "The Conversation",
+      "publishedAt": "2026-11-30T19:09:09+00:00",
+      "category": "economy",
+      "official": false,
+      "description": "Should Australia slow down the data centre boom to fight inflation? The Conversation"
+    },
+    {
+      "id": "85abc558bd78c5ca",
+      "title": "Australian home prices forecast to fall 17 per cent in century’s worst downturn - Real Estate",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcU8tTVlPZmV0NUk3M0s4eHlraHZRM0Z1bWthRmM1b2RQeF9ITk16TUhuVnFMWjFBVTlDeXFMZ2ViUHhPQnR4WlZtTV8yR1RESThoZFliR3psbGNlSGZZclJqYnNIelVIazJpVDRKbjY4QnBQTmZtbFlPTDBQOGJMd3BMa3g2N0FudFg0dVJ0SlhEVGlYOUMwd2ZTcm5DZzhkN1JkODN2ZkR1MFREbTh0amtaVEY?oc=5",
+      "source": "Real Estate",
+      "publishedAt": "2026-11-30T17:13:44+00:00",
+      "category": "housing",
+      "official": false,
+      "description": "Australian home prices forecast to fall 17 per cent in century’s worst downturn Real Estate"
+    },
+    {
+      "id": "76d0eeb1ca59d2ac",
+      "title": "Home prices fall for eighth straight month as rate hikes derail spring selling season - Real Estate",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSUg3dUlwVVB2X0xWNGQ5Tmd3LVRyX2xUbTNUSjZmazExMldpVThIRWpuM2w4ZTFLZkIzbHZIVzhocjFublV4R2RGZ2ZvSGlOdGlCZXdXcWxTNjhmdHVfZmNDOVQtMkx4MUJDTU1Yc0Vnc0o0amRfY1ZITGlSSlNOMGNxUVdvZ0F3MGd1SldBQXJfdjhNMHJLa3BoYm83YUY4R25RazJYY05nOXlsaTRDRGltWGJTbEN1UGIxVXhn?oc=5",
+      "source": "Real Estate",
+      "publishedAt": "2026-11-30T13:07:36+00:00",
+      "category": "housing",
+      "official": false,
+      "description": "Home prices fall for eighth straight month as rate hikes derail spring selling season Real Estate"
+    },
+    {
+      "id": "f776b9eba8b7670e",
+      "title": "Australian housing market suffers its worst downturn in four decades - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYllROC1ZZlBkQlpSMnNtaEIteXRhcHZoUXN6bXlrMmF0RXhuWlVnTU41bkNtM3U0Z0xMajZFbTU3azgtZ1UzWDJ4MUVsN0hhbHAydkxRRkZwQlhCcXo2enk1Q3ltR1JTX3d0YWNUUThvVUVId3E3Y1dpR2RJeFFQMmlhX0wtNEJ2bjZJN0FiUGFSX2dNV0ttdVM4c0htMzFEUnNpMXFKd2ZUMGQzZjFhN1p0LWVlRWowUFh3Zw?oc=5",
+      "source": "Reuters",
+      "publishedAt": "2026-11-30T13:04:00+00:00",
+      "category": "housing",
+      "official": false,
+      "description": "Australian housing market suffers its worst downturn in four decades Reuters"
+    },
+    {
+      "id": "05c76a4d670f856c",
+      "title": "Forced house sales a 'realistic scenario' in biggest price slump in 40 years - ABC News & Headlines – Australian Broadcasting Corporation",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSWlzWllQYTBjWHNSY1QxLUJWRVpuU0lYWkhCbnNrNWc5NDBtUzkwTmhmWEFMWnFDZWJNY1RJUjhvVF9NdWFYTHk5QVliSU9pTkdoZ3VFaW0zTEEyQ25rS2FFM0lLcFloWTktb3lITl80bzN6VWhnV1JJS2xyRk44RTYzTnRvMGFiMXNyQXBMQ1pyVlZGeHZZ?oc=5",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "publishedAt": "2026-11-30T13:01:18+00:00",
+      "category": "housing",
+      "official": false,
+      "description": "Forced house sales a 'realistic scenario' in biggest price slump in 40 years ABC News & Headlines – Australian Broadcasting Corporation"
+    },
+    {
+      "id": "9aa6f24ae7797dc3",
+      "title": "Couple buys $1.5m home, gets horror news - News.com.au",
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNQVZxOEZSZEdybDB1SEhYaEhYRXg3TXFKM055bGhCSy13WDBBVWxodnFBMkM4bmlaeGpwSTIyMDFGd1owQ25Xd0x3Q19rZWVKUTNIZ1l2Y3poWm1VOXBHMkpzT19qOWNrMnlfSnhZSEdCSnJNeVhkbFdIYlg1dFMzSFViWXZVSkFXZG5wTVQ4SVk4R0Z5bGN3SUJYMmhYM0ZqUng1LTNyODBxaS1taUc2bVBTb2daZ1dWOUxFOEtCRlFhVTIxTk00YzRkZ295bDBycFBGMFRaMnMwTVhValhJcHRBLTJzR3Rpd2V1eG9ZZnVGNTdZbjI4eXkwTS12S1JNSXkxbXpid2x5bU1Sel9US3Vpd9IBmAJBVV95cUxQWmFaRzBHbmtJOW9ZbWhMSVBxMUNiM0lORWpUUXUtUjlqNDhhWHdzZlYtV2RxZW40YkZtUjNWOVYtdzRkMjNzRWFINmVWcTlhOEI4UDZqUHEzR3hBZ05vWWl3aHJ6Ukg2YktGUEE0M3d6UmNGVVZOLTY3LVJheUVOTTlmREN6cWpoU3hZYzlNUTQ3eklZTllIeWpESHN1UEpDYklrSHBDRDN1aG03RFNXZm9YOEhjdnpob0RZclprSC0xMTAzaVFscXp6Q21Zb1JsMWE1LURNeGQwcG4xMkdaUGtSSHdUS2dEdEpSNFBma0MyS1h3bU1ydlotOUstQVF4LUhoTWJyNVlwdFE3SEFtME1fa2YtSlJE?oc=5",
+      "source": "News.com.au",
+      "publishedAt": "2026-11-30T08:00:00+00:00",
+      "category": "housing",
+      "official": false,
+      "description": "Couple buys $1.5m home, gets horror news News.com.au"
+    },
+    {
+      "id": "f439ee00ed45a23a",
+      "title": "2027 Retirement Savings Targets for homeowners: How much do you need to retire? - CHOICE",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNWpkV2dGbHlGTURKY1ZYbzBOMWlHa1U1aXJLSnhZeTdyZFVPaDVhZDZxOEJFNEtibGFMNmhIdVI2UXVWbEVVUzFsV3dGOEdWMnZoTTZNWGt2ejNpSGlxM2M4STdKaG91a0J2UUxfZU5tMXRsUkRMZFlJS1dBWUNSY2tQcVpWYmgxVTJsNmh0QnAxamFERGtIaFVrTGJGNFZBQXFab1hJT3pXSW1EXzBGRzBNakZaVkxsamlB?oc=5",
+      "source": "CHOICE",
+      "publishedAt": "2026-11-30T08:00:00+00:00",
+      "category": "super",
+      "official": false,
+      "description": "2027 Retirement Savings Targets for homeowners: How much do you need to retire? CHOICE"
+    },
+    {
+      "id": "60f0c0f720732a40",
+      "title": "Hear the eerily human AI bots cold calling Australians about their super - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMVZWc0pYVzJPeFJEQm1oQV9QRGNXR2VNU0k1Vll5Y1RIVE9jYWdOM3lOUWdsM3ptLUYzaTBKYW5zeW1kY29rTmcwSEVubEsxSjBMaVgzLVVvbnk4TWpvVC1feGZpRTJmVldUTTdQQTdSaV9BV3hTbkluTk1NV3lNcDk2ZEt1VkJhVFZmdGh1aUtmYzI0LTJZVW1LMDlVNFFGZ2dRb3Z3U1o4S1ZkeWx6MzZnMldpdFpXZUdxVlh3cUVlNzhFUFE?oc=5",
+      "source": "The Guardian",
+      "publishedAt": "2026-11-30T06:02:00+00:00",
+      "category": "super",
+      "official": false,
+      "description": "Hear the eerily human AI bots cold calling Australians about their super The Guardian"
+    },
+    {
+      "id": "73f289c4b672d171",
+      "title": "Knowledge gap offers opportunity to provide financial advice to women - Professional Planner",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYzNmNjMwNnVyU29QdF8wTUloRE0tY3FPSjFsRGRsZDA2SUREX19saDB3cWIweVVoOHdGOUtRWXY0dDBNejJhN05sMTh2SzJjLW1Oc3RtR3REN1k1aVVxNEFNVWktWHpFVk52TEQzTEw2aUNZNDVsNUhBNnp5bjJzRXc0RDdzZlJ5WnctX2hzZDNhRGVQUjlacDI4WlVqNGVzdXdoMWZNTVZYYVR3NDI5eWVhR3J2Ylk0?oc=5",
+      "source": "Professional Planner",
+      "publishedAt": "2026-11-30T04:19:06+00:00",
+      "category": "super",
+      "official": false,
+      "description": "Knowledge gap offers opportunity to provide financial advice to women Professional Planner"
+    },
+    {
+      "id": "773cab0c63aedff5",
+      "title": "This will be the largest property downturn in 50+ years, says Morgan Stanley - Market Index",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb2VubkpqY0dmandod3BOSktKUjh0QVNUQzdGMkZmUlU5bDJnT3AxeUpyR0VyY1lWODBLcUFybl84bFhJTHVGbGpxN3lyN3ZlMW1TQVpWVFZNZU1qeURxeUhzUlVRci1ZV1RYQmZfNGRtT195Z01YV1Rwa0Zyckl6YTMzWG9LRnFfcTRvSUxjd1NFenVYbmljTURQb1Z0R2dlZHVHV1o3VUtFWFg5Zk5j?oc=5",
+      "source": "Market Index",
+      "publishedAt": "2026-11-30T02:59:33+00:00",
+      "category": "housing",
+      "official": false,
+      "description": "This will be the largest property downturn in 50+ years, says Morgan Stanley Market Index"
     }
   ]
 }
