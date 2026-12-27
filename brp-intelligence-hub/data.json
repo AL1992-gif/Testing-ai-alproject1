@@ -1,9 +1,31 @@
 {
-  "generatedAt": "2026-12-27T06:07:28.936725+00:00",
+  "generatedAt": "2026-12-27T13:43:25.964208+00:00",
   "promotionMethod": "Official Australian brand websites only",
-  "promotionCount": 23,
+  "promotionCount": 25,
   "industryNewsCount": 30,
   "promotions": [
+    {
+      "id": "1c602f540dc5",
+      "brand": "Yamaha",
+      "title": "View all offers",
+      "description": "Yamaha Marine Academy View all offers OFFERS 0 Percent Finance For a short time only, you can get 0% p.a. Comparison Rate Finance, on 24 or 36 month terms, with a deposit starting from $0, on all new WaveRunners across the entire range. Find out more <i class=\"offer-card__link-i",
+      "link": "https://www.yamaha-motor.com.au/offers",
+      "source": "Yamaha official website",
+      "promotionType": "Comparison Rate",
+      "verified": true,
+      "checkedAt": "2026-12-27T13:43:18.158556+00:00"
+    },
+    {
+      "id": "04aa70431e48",
+      "brand": "Yamaha",
+      "title": "OFFERS 0 Percent Finance For a short time only, you can get 0% p.a. Comparison Rate Finance, on 24 or 36 month terms, with a deposit starting from $0, on all new WaveRunners across",
+      "description": "> Yamaha Marine Academy View all offers OFFERS 0 Percent Finance For a short time only, you can get 0% p.a. Comparison Rate Finance, on 24 or 36 month terms, with a deposit starting from $0, on all new WaveRunners across the entire range. Find out more Golf",
+      "link": "https://www.yamaha-motor.com.au/offers/2026/september/0-percent-finance",
+      "source": "Yamaha official website",
+      "promotionType": "Comparison Rate",
+      "verified": true,
+      "checkedAt": "2026-12-27T13:43:18.158556+00:00"
+    },
     {
       "id": "98f3d41faa3d",
       "brand": "Kawasaki",
@@ -13,7 +35,7 @@
       "source": "Kawasaki official website",
       "promotionType": "Warranty",
       "verified": true,
-      "checkedAt": "2026-12-27T06:07:24.118051+00:00"
+      "checkedAt": "2026-12-27T13:43:20.496108+00:00"
     },
     {
       "id": "9b9705ffaa8f",
@@ -24,7 +46,7 @@
       "source": "Kawasaki official website",
       "promotionType": "Warranty",
       "verified": true,
-      "checkedAt": "2026-12-27T06:07:24.118051+00:00"
+      "checkedAt": "2026-12-27T13:43:20.496108+00:00"
     },
     {
       "id": "d6919356d9ab",
@@ -35,7 +57,7 @@
       "source": "Kawasaki official website",
       "promotionType": "Warranty",
       "verified": true,
-      "checkedAt": "2026-12-27T06:07:24.118051+00:00"
+      "checkedAt": "2026-12-27T13:43:20.496108+00:00"
     },
     {
       "id": "a5628829b26a",
@@ -46,7 +68,7 @@
       "source": "Kawasaki official website",
       "promotionType": "Offer",
       "verified": true,
-      "checkedAt": "2026-12-27T06:07:24.118051+00:00"
+      "checkedAt": "2026-12-27T13:43:20.496108+00:00"
     },
     {
       "id": "e3596994ceaa",
@@ -57,7 +79,7 @@
       "source": "Kawasaki official website",
       "promotionType": "Offer",
       "verified": true,
-      "checkedAt": "2026-12-27T06:07:24.118051+00:00"
+      "checkedAt": "2026-12-27T13:43:20.496108+00:00"
     },
     {
       "id": "3cfdafd72be1",
@@ -68,7 +90,7 @@
       "source": "Kawasaki official website",
       "promotionType": "Offer",
       "verified": true,
-      "checkedAt": "2026-12-27T06:07:24.118051+00:00"
+      "checkedAt": "2026-12-27T13:43:20.496108+00:00"
     },
     {
       "id": "1e965884b849",
@@ -79,7 +101,7 @@
       "source": "Kawasaki official website",
       "promotionType": "Offer",
       "verified": true,
-      "checkedAt": "2026-12-27T06:07:24.118051+00:00"
+      "checkedAt": "2026-12-27T13:43:20.496108+00:00"
     },
     {
       "id": "d5032809602d",
@@ -90,7 +112,7 @@
       "source": "Kawasaki official website",
       "promotionType": "Offer",
       "verified": true,
-      "checkedAt": "2026-12-27T06:07:24.118051+00:00"
+      "checkedAt": "2026-12-27T13:43:20.496108+00:00"
     },
     {
       "id": "2ced5ac6ff75",
@@ -101,7 +123,7 @@
       "source": "Honda official website",
       "promotionType": "Offer",
       "verified": true,
-      "checkedAt": "2026-12-27T06:07:25.715333+00:00"
+      "checkedAt": "2026-12-27T13:43:22.212254+00:00"
     },
     {
       "id": "575f56574f18",
@@ -112,7 +134,7 @@
       "source": "Honda official website",
       "promotionType": "Offer",
       "verified": true,
-      "checkedAt": "2026-12-27T06:07:25.715333+00:00"
+      "checkedAt": "2026-12-27T13:43:22.212254+00:00"
     },
     {
       "id": "471a991a0eb1",
@@ -123,7 +145,7 @@
       "source": "Honda official website",
       "promotionType": "Finance",
       "verified": true,
-      "checkedAt": "2026-12-27T06:07:25.715333+00:00"
+      "checkedAt": "2026-12-27T13:43:22.212254+00:00"
     },
     {
       "id": "7f1df9434b48",
@@ -134,7 +156,7 @@
       "source": "Honda official website",
       "promotionType": "Finance",
       "verified": true,
-      "checkedAt": "2026-12-27T06:07:25.715333+00:00"
+      "checkedAt": "2026-12-27T13:43:22.212254+00:00"
     },
     {
       "id": "540940499ad4",
@@ -145,7 +167,7 @@
       "source": "Honda official website",
       "promotionType": "Finance",
       "verified": true,
-      "checkedAt": "2026-12-27T06:07:25.715333+00:00"
+      "checkedAt": "2026-12-27T13:43:22.212254+00:00"
     },
     {
       "id": "a8852651c92b",
@@ -156,7 +178,7 @@
       "source": "Honda official website",
       "promotionType": "Finance",
       "verified": true,
-      "checkedAt": "2026-12-27T06:07:25.715333+00:00"
+      "checkedAt": "2026-12-27T13:43:22.212254+00:00"
     },
     {
       "id": "84eb973f0dd1",
@@ -167,7 +189,7 @@
       "source": "Honda official website",
       "promotionType": "Finance",
       "verified": true,
-      "checkedAt": "2026-12-27T06:07:25.715333+00:00"
+      "checkedAt": "2026-12-27T13:43:22.212254+00:00"
     },
     {
       "id": "e71d11638590",
@@ -178,7 +200,7 @@
       "source": "Honda official website",
       "promotionType": "Finance",
       "verified": true,
-      "checkedAt": "2026-12-27T06:07:25.715333+00:00"
+      "checkedAt": "2026-12-27T13:43:22.212254+00:00"
     },
     {
       "id": "2f833fe0165c",
@@ -187,9 +209,9 @@
       "description": "Purchase a ‘26 Build CR V e:HEV X before 31 January 2027 and receive 5 Free Services°, plus a $3,000^ eGift Card while stocks last. Build and Price Offer details <div class=\"modal fade flyout product-tile-promotions\" id=\"modal-1580f6a148\" amb-flyout=\"promotions\" tabindex=\"-1\" aria-modal=\"true\" role=",
       "link": "https://www.honda.com.au/cars/configurator/build-crv.html?m=CRV5AHEVXSU26&amp;v=HEVX&amp;sv=SU",
       "source": "Honda official website",
-      "promotionType": "Promotion",
+      "promotionType": "Offer",
       "verified": true,
-      "checkedAt": "2026-12-27T06:07:25.715333+00:00"
+      "checkedAt": "2026-12-27T13:43:22.212254+00:00"
     },
     {
       "id": "77f301b16451",
@@ -200,7 +222,7 @@
       "source": "Honda official website",
       "promotionType": "Warranty",
       "verified": true,
-      "checkedAt": "2026-12-27T06:07:25.715333+00:00"
+      "checkedAt": "2026-12-27T13:43:22.212254+00:00"
     },
     {
       "id": "632910291a86",
@@ -211,7 +233,7 @@
       "source": "Honda official website",
       "promotionType": "Warranty",
       "verified": true,
-      "checkedAt": "2026-12-27T06:07:25.715333+00:00"
+      "checkedAt": "2026-12-27T13:43:22.212254+00:00"
     },
     {
       "id": "3fb7c0d42c0f",
@@ -222,7 +244,7 @@
       "source": "Honda official website",
       "promotionType": "Warranty",
       "verified": true,
-      "checkedAt": "2026-12-27T06:07:25.715333+00:00"
+      "checkedAt": "2026-12-27T13:43:22.212254+00:00"
     },
     {
       "id": "84f09a00c0d3",
@@ -233,7 +255,7 @@
       "source": "Honda official website",
       "promotionType": "Warranty",
       "verified": true,
-      "checkedAt": "2026-12-27T06:07:25.715333+00:00"
+      "checkedAt": "2026-12-27T13:43:22.212254+00:00"
     },
     {
       "id": "9813fc29d55b",
@@ -244,7 +266,7 @@
       "source": "Honda official website",
       "promotionType": "Warranty",
       "verified": true,
-      "checkedAt": "2026-12-27T06:07:25.715333+00:00"
+      "checkedAt": "2026-12-27T13:43:22.212254+00:00"
     },
     {
       "id": "a0c9a8c6b877",
@@ -255,16 +277,16 @@
       "source": "Honda official website",
       "promotionType": "Warranty",
       "verified": true,
-      "checkedAt": "2026-12-27T06:07:25.715333+00:00"
+      "checkedAt": "2026-12-27T13:43:22.212254+00:00"
     }
   ],
   "officialChecks": [
     {
       "brand": "Yamaha",
-      "url": "https://www.yamaha-motor.com.au/buying/offers",
+      "url": "https://www.yamaha-motor.com.au/offers",
       "status": "checked",
-      "activeOffers": 0,
-      "checkedAt": "2026-12-27T06:07:23.967729+00:00",
+      "activeOffers": 2,
+      "checkedAt": "2026-12-27T13:43:18.158556+00:00",
       "note": "Official website checked. Only explicit offers are shown."
     },
     {
@@ -272,7 +294,7 @@
       "url": "https://www.kawasaki.com.au/en-au/PageNotFound?aspxerrorpath=/en-au/promotions",
       "status": "checked",
       "activeOffers": 8,
-      "checkedAt": "2026-12-27T06:07:24.118051+00:00",
+      "checkedAt": "2026-12-27T13:43:20.496108+00:00",
       "note": "Official website checked. Only explicit offers are shown."
     },
     {
@@ -280,7 +302,7 @@
       "url": "https://www.polaris.com.au/offers/",
       "status": "unavailable",
       "activeOffers": 0,
-      "checkedAt": "2026-12-27T06:07:24.918164+00:00",
+      "checkedAt": "2026-12-27T13:43:21.355879+00:00",
       "note": "Official page could not be verified automatically: HTTPError"
     },
     {
@@ -288,7 +310,7 @@
       "url": "https://www.honda.com.au/cars/offers.html",
       "status": "checked",
       "activeOffers": 19,
-      "checkedAt": "2026-12-27T06:07:25.715333+00:00",
+      "checkedAt": "2026-12-27T13:43:22.212254+00:00",
       "note": "Official website checked. Only explicit offers are shown."
     }
   ],
@@ -300,14 +322,6 @@
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcnA4NWc2RU52WnlBLU1GY05SZFQ5aDlTemFVSm5USW5OekdFdWZyZURETnRQamlyc0lTMThfQ0VKNms2SkJfdFhrdFFfNE0tQlBwRUpQVS16czhJSTQyWFhwSzRZTU9OMEtOM2hFYWVWSFd6NW5ob2NKWkE5anZYMGtqakNvRWZYVk8zX3lwTTY4d1pOOUJwcFBhUUc2Vk1qOFNSRUthZm9mbU9yaU1EbGs4UlM1b1Z6cHVqYTgxd1hMeUcxdHc?oc=5",
       "publishedAt": "Mon, 10 Aug 2026 07:00:00 GMT",
       "source": "Marine Industry News"
-    },
-    {
-      "id": "3d50d541fcb3",
-      "title": "The handover crunch: getting December’s boats out the door without dropping the ball - Marine Business News",
-      "description": "The handover crunch: getting December’s boats out the door without dropping the ball Marine Business News",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQV2tEWnYwT2xRQUR0N1VSX2g5S2JNRDVvUWVCaWUxbFFNSHdMZExBMUU5OHBseFI5SGY2UDBFd0ZxcTJ3cll6UG5TeXptd3NLZThXd2JMOXByR1ZqT0MzeEVHVjlURjBjQWRSc1c0TFYteWw3cUJmY0dlQ3dHVEVlZHpvY3RVeldDak1sWFUxTUhhZmdVT291cGx3YWNVemVDUUpnS1cyV05vLWstNzhrSzNvQ19mbjdPVXgySE9mN3A3b0FYRkRfcw?oc=5",
-      "publishedAt": "Tue, 27 Oct 2026 07:00:00 GMT",
-      "source": "Marine Business News"
     },
     {
       "id": "3e764671834e",
@@ -366,6 +380,14 @@
       "source": "MarketsandMarkets"
     },
     {
+      "id": "0e39ec3b22cb",
+      "title": "NSW Jet Ski licence and registration fees go up again after record rise last year - WatercraftZone",
+      "description": "NSW Jet Ski licence and registration fees go up again after record rise last year WatercraftZone",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ1M1T1BwU1RVeU5jZGd1SFhJaVpQcS1KRllvVTZuWG9yeVJDcjhYcU9OYkptQk9SMHh4ZHU1LVhzaElxcENaZDloWUJ3cmR6UEt0T3NrQkRBY2xHbFdsQTRrRGdLYVVDTENOc3FCZVE0XzNOblFZZmRZbHpfM1J2eTV4UjdyMXRiQXREQ2x5S0JUZDR6ZGU3SjhyWktzWWM1REREWFpGc1FNdmIybGhSeUN3?oc=5",
+      "publishedAt": "Thu, 29 May 2025 07:00:00 GMT",
+      "source": "WatercraftZone"
+    },
+    {
       "id": "ff3e03e69c4e",
       "title": "Inside the world’s biggest Sea-Doo store – and it’s in Australia - WatercraftZone",
       "description": "Inside the world’s biggest Sea-Doo store – and it’s in Australia WatercraftZone",
@@ -414,14 +436,6 @@
       "source": "MCNews"
     },
     {
-      "id": "1f584379505d",
-      "title": "ACCC blocks BRP’s proposed sale of Telwater to Yamaha - Powersports Business",
-      "description": "ACCC blocks BRP’s proposed sale of Telwater to Yamaha Powersports Business",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ015MGFPYklvdFIwbTRUYlhOU2M4Uk9kbkllTjZfNW9nR2NINU1hdF9xUXVMTWxHWnU0YXdYUmxnYUN5akJLZ0sybDVXY29WSjBMWWhVdDhpbm5HNTlUU3lOSW1aejNCa2ljenZERmNfUlQwVGNyZHg2eEdLZ3VJM1JEYWV2M2lydWkwdGVhM2Ntdlo2M3ZJYldYNlhkRV9SZVZGZExxZHJFVXVR?oc=5",
-      "publishedAt": "Mon, 22 Dec 2025 08:00:00 GMT",
-      "source": "Powersports Business"
-    },
-    {
       "id": "82f574fd126d",
       "title": "Off-road motorcycles underpin market growth - Federal Chamber of Automotive Industries",
       "description": "Off-road motorcycles underpin market growth Federal Chamber of Automotive Industries",
@@ -436,14 +450,6 @@
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HYjdtSzY2QUp5X0dPU1R6c1dNOUVId3Z4N2psNjN0NUlIWFRybVZYNWVpeExPWVc4ak9qUWZGOUpQdHJ6c01fM3ZtUnBybW5yWnNYZkdBYkdLSUZuVlQxalBwQmpHRUFrNGVDVmNfOA?oc=5",
       "publishedAt": "Thu, 08 Oct 2026 07:00:00 GMT",
       "source": "MCNews"
-    },
-    {
-      "id": "d922f84245d5",
-      "title": "CAR Group Limited (ASX:CAR): How Do Niche Verticals Add to Its Marketplace Network? - Kalkine",
-      "description": "CAR Group Limited (ASX:CAR): How Do Niche Verticals Add to Its Marketplace Network? Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOEFHV1hxOHh6ZlljSWFPd2UybjFuaE5Fa1U3WFRDS1pjTHJLbElpLUFOOVdUdjV5MU5JVTcxZEttd0VYYjZYa0szSjBvS2J6bkRHRU5iOVQ3bWl3czJoME1mSnBwbm95YVlxZmQzc09XcndnX0FCeTQyelFwb25xaTFSTGZ6NkhtTUtaNWg1SllsWkRTVGd3S3diQXIwY1NyX01PX0F1WTJpNHBQSzlrbkI0NnMxTnNl?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "source": "Kalkine"
     },
     {
       "id": "d84e6706ee3f",
@@ -518,19 +524,35 @@
       "source": "WatercraftZone"
     },
     {
-      "id": "0e8f8af5d204",
-      "title": "Kawasaki STX 310R: Insane 310hp supercharged mid-size Jet Ski unveiled - WatercraftZone",
-      "description": "Kawasaki STX 310R: Insane 310hp supercharged mid-size Jet Ski unveiled WatercraftZone",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcWY4ZlBPUW44U29pczVaWG1iNmt6a1BCMmNXQUY5NGpZWFNfQWdfdzljaUlHdHRUYUZkR0pjczFrbVpvMklZV1RvRnAzXzF4S1NFMnRhUV81YjRhbWtEbVlFR0s5SmVRTFh1T2NlU1JxMUN2QWZ5QXRBS0x2V3M2Qy1hVzVScXJlaDZocU94RFdlZk13WV9FcE9rUnlDVGJxVEx0Y0ZZRks?oc=5",
-      "publishedAt": "Fri, 25 Sep 2026 07:00:00 GMT",
-      "source": "WatercraftZone"
-    },
-    {
       "id": "00d7a51cf5a4",
       "title": "2027 Sea-Doo range gets major power boost with 350hp Senna, RXT-X, RXP-X and GTX - WatercraftZone",
       "description": "2027 Sea-Doo range gets major power boost with 350hp Senna, RXT-X, RXP-X and GTX WatercraftZone",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hOXJrV2hfV1dnTWJqQ2MwVzNWZ0ZfbU5PUC0yWlFVbkMzV3prYXk4clprRk9ObndXQmNsMFRmLUdQZC10ZWZwRjJ1SGh4c1BEbVdibmRCa3dvemQxZ2tFNlAtckdOdDRjU0Y5MHRDb256MnVzS1pqX1N0UQ?oc=5",
       "publishedAt": "Tue, 18 Aug 2026 07:00:00 GMT",
+      "source": "WatercraftZone"
+    },
+    {
+      "id": "c07a1039c14d",
+      "title": "NSW Sea-Doo dealers launch mega discounts to coincide with 2026 Sydney Boat Show - WatercraftZone",
+      "description": "NSW Sea-Doo dealers launch mega discounts to coincide with 2026 Sydney Boat Show WatercraftZone",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNclAxREpoTGs3b2wxb0NOemc3NFpJUkFoa2k4elNHbVJLd2ZGQnJQa3JRTjZiNEVqQUY2WW5mV2FZVFhYaUo1Qy1QMVFhN2lkeEhuOW5lQ0J1WFZVM3ZVYUwxaGdWOE9lRmtmNXhZVGxoLUs3Mk5Ma1psSjZSMG1YOFpEMmVmZXYwdlpmZ0I3SHQ3dl9adEpXVlJyWFFLNm52UlNPMw?oc=5",
+      "publishedAt": "Sat, 25 Jul 2026 07:00:00 GMT",
+      "source": "WatercraftZone"
+    },
+    {
+      "id": "61aa5c9c2c70",
+      "title": "Newcastle Kawasaki Jet Ski launches hot deals to coincide with 2026 Sydney Boat Show - WatercraftZone",
+      "description": "Newcastle Kawasaki Jet Ski launches hot deals to coincide with 2026 Sydney Boat Show WatercraftZone",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSy1SbXRlUUdKczBDa3J6bHFhLW12SDNjUHJfb3VpUnhZeEo3b0tRRFBFQlZDM1VzSENUR01aQ0l6ZGhEWHA1bXdENWNDcnBBZUNVZDllZTBDelFqSzdXeEo0QjBIbGg3Tk9PU1JtMktJNHpmQjg2M0xpcVpVTnBFLVdaR1NKWkR2R3A3dTZXQlkwd1VBcEhzaVR2VXRLVzdDREhGdUV6aVZzYzFSN3NHTzlGa0J3dw?oc=5",
+      "publishedAt": "Sat, 25 Jul 2026 07:00:00 GMT",
+      "source": "WatercraftZone"
+    },
+    {
+      "id": "c1df3d85fb5f",
+      "title": "NSW Yamaha WaveRunner dealers launch hot deals for winter - WatercraftZone",
+      "description": "NSW Yamaha WaveRunner dealers launch hot deals for winter WatercraftZone",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcG9teXNfR3NDQ3I5cDJLeloyT0dLUXJzSjFTblgzcmFmcW5QMEp5WXNGbWNnYWZWMmYycE5rZ1RXcFFkMkNaRmZuaU81TklEbWxJMTlNakhUV3pwdmhic3F1dFRST1ZmNzUzSXFIcGlmeGxlYUZpTHR2Sl9ndFlYd2JSRVU4dnNfNjE3ekdVX3FMaVZkSGlBYUtiNzRfVFBoTWc?oc=5",
+      "publishedAt": "Fri, 24 Jul 2026 07:00:00 GMT",
       "source": "WatercraftZone"
     }
   ]
