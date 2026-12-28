@@ -1,7 +1,47 @@
 {
-  "generatedAt": "2026-12-27T21:03:44.988467+00:00",
+  "generatedAt": "2026-12-28T01:09:48.815478+00:00",
   "sourceCount": 7,
   "articles": [
+    {
+      "id": "e146837275ac2dfb",
+      "title": "Holden failed at this strategy, but another brand thinks it can work - Drive",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLXh6RG43TzNGay1DMm1xSkJVQnFwVExwdFlvZEhIUm90LWFJT2dUTU5LMzByNTNjZWJfVkhoU24tRVBzV2Y2TlVNZFJFOWJ1U3lWaFdUd21hNWJGWHFzOWhFREZTNHVYQXJSbUFLamctUy1OVjUwazNNQnRhTUJBZWxWUnBuU3prQWlfUUt3?oc=5",
+      "source": "Drive",
+      "publishedAt": "2026-12-28T00:08:29+00:00",
+      "category": "markets",
+      "official": false,
+      "description": "Holden failed at this strategy, but another brand thinks it can work Drive"
+    },
+    {
+      "id": "2f1fef9456e05794",
+      "title": "Will property prices recover in 2027? - Property Update",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51cDBDakNfcTI2R0EydkVOc25USXBFaVVyb0dldEhZWnVfMEM0SlNxOXJ6MlZsb1dLT0ozQWYtOVBjeFhjcFpLZlg0a1U4WFo5T0lYM3F2NkNYUGRfbU1YRVlYeGw2elB1RFg5a2l2YWMyZVMwLWc?oc=5",
+      "source": "Property Update",
+      "publishedAt": "2026-12-27T23:59:46+00:00",
+      "category": "housing",
+      "official": false,
+      "description": "Will property prices recover in 2027? Property Update"
+    },
+    {
+      "id": "99b372474da55775",
+      "title": "5 ASX 200 shares to buy and hold forever (including Macquarie) - The Motley Fool Australia",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSl93VXRxQTFROWhFNE9vMVdJZWJOY1VVZjVvQjhXMWhVNDctVHNZbUpQMzdULWRmbWZaeFNiQ3U5UWdLN0lLMFhfeHUzMHp6M09UbkxxcUxqekZ6S2VQRDQxbThCemhuRFJzOUZzMWFfcDlzZFRoeS1IX0dmdFBublVn?oc=5",
+      "source": "The Motley Fool Australia",
+      "publishedAt": "2026-12-27T21:44:26+00:00",
+      "category": "markets",
+      "official": false,
+      "description": "5 ASX 200 shares to buy and hold forever (including Macquarie) The Motley Fool Australia"
+    },
+    {
+      "id": "96badba6c2d0609a",
+      "title": "ReadCloud Ltd. Market Cap – ASX:RCL - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9WNFIxTVNVQmFxVFRSTVVrd3lEVC1QUlhqdFlTNXlZN18wdEl6dHZJNHp3UFdwa213NU03OVBmSDg5N3d4NW9zMV8wdkJHSHU5RmxtLTk3bUhWSm5Mc1pHWllZTkdPcWJFNTlrODA0UXZidzhX?oc=5",
+      "source": "TradingView",
+      "publishedAt": "2026-12-27T21:10:52+00:00",
+      "category": "markets",
+      "official": false,
+      "description": "ReadCloud Ltd. Market Cap – ASX:RCL TradingView"
+    },
     {
       "id": "b7143fa284802bfc",
       "title": "Why Lifestyle Communities (ASX:LIC) Fell Even As It Turned A Profit - Yahoo Finance",
@@ -18,9 +58,19 @@
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYXJ1UEhkX2dVd3cweEtEWDNwd2pwUXVfWkpSNHhrWkRxclQ0U2ZBeFRPZFBjMkJObkMya0hONTJGQXRiUDdxMG12TjY2bmY3UDVlRmxYYWdoZHI5VmRFdFhNNzlOMVBsQnR1N19haEdKRUhDeFRGeGlraFZ5MHlwbEhlVllHUGprMHctZzJpN3pzTTZuRWxOTFIyMnMxUnFBRHZ3TlR6azFteVRxVVYwd0RhMA?oc=5",
       "source": "ABC News & Headlines – Australian Broadcasting Corporation",
       "publishedAt": "2026-12-27T19:00:19+00:00",
-      "category": "housing",
+      "category": "economy",
       "official": false,
       "description": "Five rate hikes, AI and a fuel supply crisis: the economic year that was ABC News & Headlines – Australian Broadcasting Corporation"
+    },
+    {
+      "id": "63377a97e4acfba0",
+      "title": "Economists tip house price falls in 2027. How far will they go? - AFR",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZXRtNlMwUlVqR3dSN3g4c0VVaEhaZkhDeWpxOXVoNWxLRllSYVdxWmFTT25BcXpNNllXU3NUZkRlUWozS2FQSVA4dXNJbk5jOG8xZzlJOHdjNVVzSjdiaWdtTGRwRGJGbEtCb0lwX1M2X0oxWktpaHVMSURtdmNjWWNzTzR5UFZPUTFsaEdjNmlyQmxBOFRLQ1FLYVVkZnlVMVU1MW5qd3JtUEh2Q0tOcGV3ZHdrdE1VZ3c?oc=5",
+      "source": "AFR",
+      "publishedAt": "2026-12-27T18:45:00+00:00",
+      "category": "housing",
+      "official": false,
+      "description": "Economists tip house price falls in 2027. How far will they go? AFR"
     },
     {
       "id": "46c9c1b4e169ec2f",
@@ -81,16 +131,6 @@
       "category": "companies",
       "official": false,
       "description": "Commonwealth Bank Of Australia (ASX:CBA) Cancels Christmas Leave As Cyber Threats Rise Simply Wall St"
-    },
-    {
-      "id": "2f1fef9456e05794",
-      "title": "Will property prices recover in 2027? - Property Update",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51cDBDakNfcTI2R0EydkVOc25USXBFaVVyb0dldEhZWnVfMEM0SlNxOXJ6MlZsb1dLT0ozQWYtOVBjeFhjcFpLZlg0a1U4WFo5T0lYM3F2NkNYUGRfbU1YRVlYeGw2elB1RFg5a2l2YWMyZVMwLWc?oc=5",
-      "source": "Property Update",
-      "publishedAt": "2026-12-27T13:02:21+00:00",
-      "category": "housing",
-      "official": false,
-      "description": "Will property prices recover in 2027? Property Update"
     },
     {
       "id": "113aac6cab58b8ec",
@@ -253,41 +293,11 @@
       "description": "Broken Hill Mines (ASX:BHM) Builds Multi-Source Ore Feed at Rasp Processing Plant Kalkine"
     },
     {
-      "id": "8f8e6f467c9e0379",
-      "title": "88 Energy (ASX:88E) Monetises Icewine Seismic Data Ahead of Augusta-1 Drilling - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNzFZV3dGUnR0d3p6Zl8wMFo0eG9RZXp1ZFNSSV9jU0xaZ2RqcS1NM2ZTWXVkUmRjM3RDTWFJM1E5S2dQanBCX2t5ZENsMHM2b1VaSTZuUURsTXlNeXNxNmJrbU1VQ0xPNkdZeWtNeGV6RmtheUtUY3NCNWZfYzlZeTlmYldWNEVCZm5sQTJ4YnlHcWdib2ZFWlBPOVdERC03RVE0WWRObXJ5TldtYVo0?oc=5",
-      "source": "Kalkine",
-      "publishedAt": "2026-12-27T11:06:00+00:00",
-      "category": "markets",
-      "official": false,
-      "description": "88 Energy (ASX:88E) Monetises Icewine Seismic Data Ahead of Augusta-1 Drilling Kalkine"
-    },
-    {
-      "id": "6b0f024b6dd71747",
-      "title": "Prescient Therapeutics (ASX:PTX) Reviews Clinical Development Pathway for PTX-100 - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWExlVVdnSGFGSXowbXUybE9Ca0xQdlhEeGwxS3VTTlYxYm0wWlZ1bkF4TU9yUEhCc1ZzMHdCNDJkaklQZm9JS09iWkVWZGJGV2txdXFrWTM5LWtBZG10RGVMaWYxd3JkdUMyQ1hzTlB1T09HS1lYay1zU1U1bHVUekJsbHVxOWhxaERvbkk3TFlaS3RockhadTFhNmh0UVZFSEVCVWt4SmpkSjFaMHlkaXNjRDJEZ1Zk?oc=5",
-      "source": "Kalkine",
-      "publishedAt": "2026-12-27T11:06:00+00:00",
-      "category": "markets",
-      "official": false,
-      "description": "Prescient Therapeutics (ASX:PTX) Reviews Clinical Development Pathway for PTX-100 Kalkine"
-    },
-    {
-      "id": "0b91d19a507cf937",
-      "title": "Orion Minerals (ASX:ORN) Breaks Ground at Prieska Copper Zinc Mine - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbHk0YW1xU252ZkpPZGJvUnpZNmFCN050U3pISzR5UTUtWlhXYjN6Ym5Ra1ZNUTVabTNCV1BUcTRlVkl2U2JleTVkWVRKMzhGdG1vNzJLWVJtaDlLU1V6QWttWk1aa2gyUkp4anJ2enpRQnFKZXBCTEdyN3NFM3ktU05qWjZUb1RxM2t3RTJ4MXFMRlFzbXZmcnlVVHRsQ2Y5Sjh1ZFJhZXk?oc=5",
-      "source": "Kalkine",
-      "publishedAt": "2026-12-27T11:06:00+00:00",
-      "category": "markets",
-      "official": false,
-      "description": "Orion Minerals (ASX:ORN) Breaks Ground at Prieska Copper Zinc Mine Kalkine"
-    },
-    {
       "id": "6c97542dc0936689",
       "title": "ASX buyout fever coming in hot for 2027 - The Australian",
       "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNUVFwNE1ReU14LVNDc2tZTjJTZ3hIUjJRV21aTGFPYlVSNTlQVkdFUjZHMzgtWGxuRkRrUEpNS01Zc2JFVTFmNkdGQnppYmpWczNzOC02ZDJnUG4yU3dyU29KNGtFaHc3ZmlBcFpuYmVKak1wT25BYzhaZ2QwRFRxVkNUbUozQlpQbFlIMDBwWHUtMlZpLXA2TUpqZmNvWTBQazAtWDluQ2xsTFdZR3RQZGVtTVJfd19xTVJxSV9Wa09iZk16WjUzOFY1a29oRkVydnMwcnpYX3lYdy1CcHlJNEw4STdJMGQ1MnZOcHhXVUNocW5jdUx1bDFmVkxZak1QWVJXbDlacmlocDQ?oc=5",
       "source": "The Australian",
-      "publishedAt": "2026-12-27T04:37:42+00:00",
+      "publishedAt": "2026-12-27T05:07:46+00:00",
       "category": "markets",
       "official": false,
       "description": "ASX buyout fever coming in hot for 2027 The Australian"
@@ -313,16 +323,6 @@
       "description": "A new affordable 2027 Mitsubishi ASX is what Japanese brand is missing to rival BYD Atto 2, GWM Haval Jolion, Chery Tiggo 4 | Opinion CarsGuide"
     },
     {
-      "id": "13496557efbc5003",
-      "title": "Vanguard Australian Shares Index ETF (VAS.AX) stock price, news, quote and history - Yahoo Finance Australia",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sbmo2QlBnNDFDYkFBZG83QTlqcklDMzRjbmJlX0szYnlCQTZqTTZyYXRCalp4UUl5LUZWaWk3T2M5RmQyVFBucVJZeUdSZzFaUHpSeQ?oc=5",
-      "source": "Yahoo Finance Australia",
-      "publishedAt": "2026-12-26T12:00:18+00:00",
-      "category": "companies",
-      "official": false,
-      "description": "Vanguard Australian Shares Index ETF (VAS.AX) stock price, news, quote and history Yahoo Finance Australia"
-    },
-    {
       "id": "2e7ee398ee47cd73",
       "title": "Thorney Technologies (ASX:TEK) Tracks Portfolio Value Across Technology Investments - Kalkine",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaXBnQm1VUjNycHpjMmJtam56b3Z1MWsxUXo1c2g1eks1bVJJWGxOTVI1S0R2NlJOUW5KYkJuQjVydXpJcWxVUjRVc1NUSWR1SkZnYVlyd0hvR3BqQ1FjZGVqdU1FUTNvdFdRbE9ZajhtTnNYRzhpcmZya1dSRHEyZ0RseFYxV1NpNFNUZmRkbkcxa2tNWkpJTjNlNEJUTWQ0WmpOekhKN21xbmFtMTRwb1ZLZ0Q0OWd2VVE?oc=5",
@@ -341,6 +341,16 @@
       "category": "housing",
       "official": false,
       "description": "Housing market experts got it wrong The Spectator Australia"
+    },
+    {
+      "id": "b5d481a4ff5ed70b",
+      "title": "Fortescue Ltd (FMG.AX) stock price, news, quote and history - Yahoo Finance Australia",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zd0VOVmhYNjB3el9wamcxcFJLSnlxRXMtM0RIbzhDQzZJRTFmUmpONzZTdGZoNTg1UlhxdTlhWnlPN3FJRW1lOURyRmlGckxCYkZDZw?oc=5",
+      "source": "Yahoo Finance Australia",
+      "publishedAt": "2026-12-25T21:57:28+00:00",
+      "category": "companies",
+      "official": false,
+      "description": "Fortescue Ltd (FMG.AX) stock price, news, quote and history Yahoo Finance Australia"
     },
     {
       "id": "eb53b34dd81daac3",
@@ -363,36 +373,6 @@
       "description": "Is Austral Resources Australia (ASX:AR1) A Bargain Based On Earnings? Simply Wall St"
     },
     {
-      "id": "b5d481a4ff5ed70b",
-      "title": "Fortescue Ltd (FMG.AX) stock price, news, quote and history - Yahoo Finance Australia",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zd0VOVmhYNjB3el9wamcxcFJLSnlxRXMtM0RIbzhDQzZJRTFmUmpONzZTdGZoNTg1UlhxdTlhWnlPN3FJRW1lOURyRmlGckxCYkZDZw?oc=5",
-      "source": "Yahoo Finance Australia",
-      "publishedAt": "2026-12-25T13:59:48+00:00",
-      "category": "companies",
-      "official": false,
-      "description": "Fortescue Ltd (FMG.AX) stock price, news, quote and history Yahoo Finance Australia"
-    },
-    {
-      "id": "e60cd130f62504ac",
-      "title": "EROAD (ASX:ERD) Focuses on Australian Fleet Technology Growth and Its FY27 Transformation - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNemxkMDMtZFFIOVdsWWVXQ3VUNUNzZV9IaUFkU19fR1Q0YkZiNWFHajhGamFPYXNhMjdaWlNnZFJNQi1tTm5MOFNEeVJuM3lYaW5CSWFjZWl3ZWNud3I5UkFaWWtJMm5Ic1FkV2hzUXZ3dDBxVEtiNWtNV3NYcjV2dTZPeFFZWGFkc2duT3p1MDFwSTRBR3JYRHJGS3NCXzlMWkJWcXNuNTRKaEVxd2lHeEdoSUpzZlgwblZsQktwbXd4X3EtcmQ0?oc=5",
-      "source": "Kalkine",
-      "publishedAt": "2026-12-25T10:05:00+00:00",
-      "category": "companies",
-      "official": false,
-      "description": "EROAD (ASX:ERD) Focuses on Australian Fleet Technology Growth and Its FY27 Transformation Kalkine"
-    },
-    {
-      "id": "af2236f5aefc0d2e",
-      "title": "United Overseas Australia (ASX:UOS) Highlights Development Sales and Its Expanding Property Pipeline - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMHBuanJwaVZBazhhdzZHa2NrU1YyWmt2eC05cE50V2ZETy0wZ1ZsRlg5WW80Z1p1dXFWc2Jtc21VcGRWdHdHTzA1N2xnZ3RnZ3drbU9CNDllZVVUN1FIWnlLcUhRTWx5akl3ZDJoNFRoS1lnZFFJLTRzang1Z3BmR1ppLU4wQmNwVzFwa2dENnEtZzhfSUNzc0tfS2MybG95OGp3dGMwcktIY29NZFdWYlZtU2NTWXRqYXVBU3N1SU0ybXUxbEd0SVpSRk9NVjhNd0tN?oc=5",
-      "source": "Kalkine",
-      "publishedAt": "2026-12-25T10:05:00+00:00",
-      "category": "companies",
-      "official": false,
-      "description": "United Overseas Australia (ASX:UOS) Highlights Development Sales and Its Expanding Property Pipeline Kalkine"
-    },
-    {
       "id": "bf5ab3b125c03346",
       "title": "HALO Technologies Holdings (ASX:HAL) Prioritises Subscription Services and Adviser Partnerships - Kalkine",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONUM5SEREeWNCTzIxeHY3ZUN3U3RPczlfTlMxcENwZXVscHQtaXRRR0lHXzlBVjVlX2dKN3pIMmpMeFQ3YUZabnR3SGdObzFGY08wMWJGNlhtVkd2eFZ6M0tIek94dC13UV9jUG9vS3JaNHF6NDV1cGdaSy11V0JkU0lDdDRWSHhjMHVqdm45cnhwQVR3dTczTmtOalJUMm5lR1d2dnpXYWVfdVo1aUpKNUdSclp5WVNRTVZTNkN6ZVZTOHhndmtWSlpR?oc=5",
@@ -401,6 +381,16 @@
       "category": "companies",
       "official": false,
       "description": "HALO Technologies Holdings (ASX:HAL) Prioritises Subscription Services and Adviser Partnerships Kalkine"
+    },
+    {
+      "id": "6cdc747f635db0e9",
+      "title": "Lindsay Australia (ASX:LAU) - Stock Analysis - Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN2NzQnNjSDlnU0pVMk9CUWRjRUpSR01lUklCQXJDNk10RHZHLTBHMWxrNXc1OGNYYmEtQkxDV2lOb3JyeG93UjJOaW5zclFfeW5XTHpZdE9lT3RfY2xsd3JOTDhjeFNvWmYxWWRhZllSYklPVndmQkVLNHJDSHF4aGFMMjN1Zw?oc=5",
+      "source": "Simply Wall St",
+      "publishedAt": "2026-12-25T08:00:00+00:00",
+      "category": "companies",
+      "official": false,
+      "description": "Lindsay Australia (ASX:LAU) - Stock Analysis Simply Wall St"
     },
     {
       "id": "ba54bd888a24daf4",
@@ -423,6 +413,16 @@
       "description": "PLS Group (ASX:PLS) - Stock Analysis Simply Wall St"
     },
     {
+      "id": "b39aea011f0bea0d",
+      "title": "APA Group (ASX:APA) - Stock Analysis - Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WUmpwam5WV0kxdVAwaS13X1NYZ21hYmh5TVJEOHo0Qjk5TktwcDYwUWFIUTZsVEQzbm5BbUVrVkI0T3FQUkpjZGltNmZ6UzNnamtxcFdsMnFPUU5LNnM2UmJNcS1aRUd6MVM5QjJEUUI2OFpP?oc=5",
+      "source": "Simply Wall St",
+      "publishedAt": "2026-12-25T08:00:00+00:00",
+      "category": "companies",
+      "official": false,
+      "description": "APA Group (ASX:APA) - Stock Analysis Simply Wall St"
+    },
+    {
       "id": "de6e97c3ffe4dd80",
       "title": "Objective (ASX:OCL) - Stock Analysis - Simply Wall St",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3ekFhaTBISURLcWszQ0tRM2EweVJsZXBYRXI1dnNKTWlJSDItblNSbXVVWWVKekxwSU05d1JNVGVRVUQxTm1MWktpclRvdGdoWF9OMWdyQXFLd0U1eHZIV3Y1SURsVXpFZE85QmV6M3hLZDA?oc=5",
@@ -433,16 +433,6 @@
       "description": "Objective (ASX:OCL) - Stock Analysis Simply Wall St"
     },
     {
-      "id": "2cdff23e46741f9e",
-      "title": "Lottery (ASX:TLC) - Stock Analysis - Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04b1JhWVlSU0VmdnVtcGNuNUpuSHIyR1VCc0NHelpWWEVPUy1GSkRrNVFPM21EN1lmSjVCWlJ1NWF3YWRuT2Rkejh2WmFQMUlsVk9jRlBUQ2hEcUhESFQtMHVva1k5UlZzNEwwTm1MbTFNd2VjQlJHR0dISF8?oc=5",
-      "source": "Simply Wall St",
-      "publishedAt": "2026-12-25T08:00:00+00:00",
-      "category": "companies",
-      "official": false,
-      "description": "Lottery (ASX:TLC) - Stock Analysis Simply Wall St"
-    },
-    {
       "id": "b78f968327e413b5",
       "title": "Enero Group (ASX:EGG) - Stock Analysis - Simply Wall St",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sZmxwN2t4RFd4WHd2WExoMzRMa0NCSkIxMl9aOXNzTDJBMUVKaklzNEo0Smktd2hrWDRrVUZlTWg1emZMTWlFbjZUS09ILUhwYW5UN0hzU1YwNV9CaEtfVFFVTVFqVVBJWGZjTmFzb2FpUQ?oc=5",
@@ -451,6 +441,16 @@
       "category": "companies",
       "official": false,
       "description": "Enero Group (ASX:EGG) - Stock Analysis Simply Wall St"
+    },
+    {
+      "id": "e340162a33817c44",
+      "title": "Sonic Healthcare (ASX:SHL) - Stock Analysis - Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBteEdNVnNOQ2VOdEplaDdnVnJkQnBqUVJhdHpZMjlvNExtWnFKam1zRWpUOEY1V2pWeHFtcWJzWXFOOHBfaWlwQlJkMjduRDFVbHpoOVR0WGQwejlpY0l3YWlULVo3cFZXckxZbGMyM2ZTa3BGYVcxLW9HOGNBd0U?oc=5",
+      "source": "Simply Wall St",
+      "publishedAt": "2026-12-25T08:00:00+00:00",
+      "category": "companies",
+      "official": false,
+      "description": "Sonic Healthcare (ASX:SHL) - Stock Analysis Simply Wall St"
     },
     {
       "id": "720f7f3208868aaf",
@@ -523,6 +523,16 @@
       "description": "Dusk Group (ASX:DSK) - Stock Analysis Simply Wall St"
     },
     {
+      "id": "2e32de8391252602",
+      "title": "Storage King Group (ASX:SKG) - Stock Analysis - Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbVp2YnNGUW9rcW5GZ01GZzYxaHdVYmdmMk81Z0JyMTdVR1JDeUJRN2ZBNDg3SmM1NC13SDl2dUp4VDVZbVJncEpYQ2tFcFFjbWVjSDRLSFgzaUhZY1pkbWxPdmkxZUwtSzU1cUZfTE1kMTRycC1MT2dOa01tN0ZmWkpHSQ?oc=5",
+      "source": "Simply Wall St",
+      "publishedAt": "2026-12-25T08:00:00+00:00",
+      "category": "companies",
+      "official": false,
+      "description": "Storage King Group (ASX:SKG) - Stock Analysis Simply Wall St"
+    },
+    {
       "id": "8a86ae35a38bf4f2",
       "title": "Judo Capital Holdings (ASX:JDO) - Stock Analysis - Simply Wall St",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XZ0dvT3Uwem9ncXZvaXR5d3JLNi0zcUxPaWl2WDNUUmxaM0NDRW5pUjZPc3JBMWZqcEFrU2Q4bWtpWWk5SlpmNXhCR2dVMmtRU1FFc0p4UlBOc1RWSXlqT1BjQTdZYURmYWlGWEp2ZXdkVnJDMnlRaGlXdDF5Sk0?oc=5",
@@ -531,16 +541,6 @@
       "category": "companies",
       "official": false,
       "description": "Judo Capital Holdings (ASX:JDO) - Stock Analysis Simply Wall St"
-    },
-    {
-      "id": "e92a4e1be3c02288",
-      "title": "Pepper Money (ASX:PPM) - Stock Analysis - Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc1FTcXhtYWh5M1Q2dGJPU19idHhPRHNhc0NjaDhaMU1SZGpXU25pSGRETXltU0Z5N2xUZ1pacVJvbFl1RlYtRHRsU2FjS3hjblpBV2UxTjZPTVNMREh1OEhNZWdGVXhZNVhVNWtlWUdENW1IcnlSWGFGb3BHdVJiWHRBSXlEOUdMMFE?oc=5",
-      "source": "Simply Wall St",
-      "publishedAt": "2026-12-25T08:00:00+00:00",
-      "category": "companies",
-      "official": false,
-      "description": "Pepper Money (ASX:PPM) - Stock Analysis Simply Wall St"
     },
     {
       "id": "f1f7a4ed061d3a89",
@@ -571,26 +571,6 @@
       "category": "housing",
       "official": false,
       "description": "Mortgage Rates Forecast For 2027: Experts Predict Whether Interest Rates Will Drop Forbes"
-    },
-    {
-      "id": "dabaa3dbdec1ebb9",
-      "title": "$14,000-a-year boost for more than 4 million Aussies - Nine.com.au",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNHpFalpjek1PRGxfQ3kxclJfcktzMU5ZT1RJTnNxaU1ZaU02Z3ByNExqWEFWRnRYNHFxcXZJZlpaRWNSb0RWWUpkcjlJajZXYlBadXhmRTZxQzFRSjcyTWZIT045aUVaTXF2dFI4dXhBWnZXX2QxSFowRnppTlFUTzNMblZWeUxjWGNHTi1DaGM1aU5CQzFPN0FOQTYtcVVmR004S1ZtOXV6RnRXMmhocGdmeDdETzdtSkE?oc=5",
-      "source": "Nine.com.au",
-      "publishedAt": "2026-12-24T02:08:32+00:00",
-      "category": "super",
-      "official": false,
-      "description": "$14,000-a-year boost for more than 4 million Aussies Nine.com.au"
-    },
-    {
-      "id": "ba35a0d474ca6d2e",
-      "title": "ART and Morrison establish strategic platform with AGL to deliver $5bn investment in Australian renewable energy - HRL Morrison & Co",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdmJ1Z2c0OEF1YU0tR0pGWTlIZ0JhYldueWlxaVVxUGotYy0zd1NmT09yOEFfOWNoMnpmNzJKRlFUZVRYV0t6SG5rdV8zeXRfMWpvUTAzbHB1WWRtNlpOcnlsZ21QdVNJMnFZYXFXRFd0cFpnNTE3RVMzWEpsLUJpMGFyY2tJZWNUUHlzZ2lzaU82cEFuS3A2SjFER182NGd0TnROVzRaaGxkbUItQUZVcUlCTTRueERFd3FVYjBZeFlUb3NHVXFQQ1JfU3otM1F2NWxRYko4YjJWdVp2Z2IyazYzM2ZpNVJUenc?oc=5",
-      "source": "HRL Morrison & Co",
-      "publishedAt": "2026-12-24T01:57:40+00:00",
-      "category": "super",
-      "official": false,
-      "description": "ART and Morrison establish strategic platform with AGL to deliver $5bn investment in Australian renewable energy HRL Morrison & Co"
     },
     {
       "id": "607d2646cf8ce1fb",
@@ -843,16 +823,6 @@
       "description": "Reserve warns of a ‘challenging’ 2027 as households face rate pain SMH.com.au"
     },
     {
-      "id": "5941147ad5a0a8be",
-      "title": "Reserve warns of a ‘challenging’ 2027 as households face rate pain - WAtoday",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNml5dDlUX085azRLOXZDeExEd1NvcmRROG1BMVFCQ1N1OGpDWjlILVVsRFFWZWNSUkdXUERyaGlURGp3UUd5bWlZeGh6d2lmaTlMa2JrWlNLVU0ya2hPSC02VEx0eFgxT2NiOFpBeVJPREtHb2M0aVZjOTRtWnRjUVlOSVJITlVFMl9rUC1CRnN6TDFZRmkxenZjVWZUT2otanZFcmh0TDZ0bGI4ejB1Tk1EZzk2aG5WUTAwRTRRNkU0VDQzZWNrVg?oc=5",
-      "source": "WAtoday",
-      "publishedAt": "2026-12-22T06:45:00+00:00",
-      "category": "economy",
-      "official": false,
-      "description": "Reserve warns of a ‘challenging’ 2027 as households face rate pain WAtoday"
-    },
-    {
       "id": "7d73914dbe965f39",
       "title": "Aussie shares edge higher as RBA minutes cool rate cut hopes - CommBank",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ1lGRGRCckJoNzR6V1AyazY1LWpaTTl4RkowdUdYeC1KSDlnWEZYWExJQ2FQR2JWbmhyZFpUZ3pNQ2NEendaSjA1bXR6MEFoUjlqQTRlc002d2VCQUlFOGFtQ1BWWGZUT192WU1uOVV2UFU0S09CY1RPdEZBYUFmdUFPeHNGOUpXQ2RQTG9LN09qTEFSUTM2NEhGdEE?oc=5",
@@ -871,6 +841,16 @@
       "category": "economy",
       "official": false,
       "description": "‘No painless way’: RBA’s grim 2027 warning News.com.au"
+    },
+    {
+      "id": "eb7b79a0a01bc45a",
+      "title": "A home of one’s own or a home that you own? - theageingagenda.com.au",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTEJIUUszY1otS2JGT0l4UHRZeDZCOWVRZ2pVVDdRTHdReVBNajJDNlAtN1l1Q3BKRG5sNmFySFhrSWpaa3lxaFV6MTBQdmtsb011VWt2STFCR1VhMEh2bG81NWs0ZnpMTkY0OC13TjljNVdZNG1LVnljUEJRSi1fY1RYazIxU0hsdUtJRERhbHZfczBX?oc=5",
+      "source": "theageingagenda.com.au",
+      "publishedAt": "2026-12-22T04:27:02+00:00",
+      "category": "housing",
+      "official": false,
+      "description": "A home of one’s own or a home that you own? theageingagenda.com.au"
     },
     {
       "id": "dd1d6e457c7b3fb3",
@@ -901,6 +881,26 @@
       "category": "housing",
       "official": false,
       "description": "Australian property prices tipped to bottom out in 2027 as rate rises peak Real Estate"
+    },
+    {
+      "id": "d5c8cafbb7162156",
+      "title": "House price slump could worsen in 2027, leaving first home buyers exposed - mpamag.com",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOempCVUJqMjFaYlpURi1FMmFyUUtiTHhLaUVnczMxUnRPVU5tZzg5QUhEVlVfYmhhWXlQTFo3ZmcwMzZva290Q0JRaEV4UmlKNklqRUxmRk16MlJWT0c5YVhWZFJ5RVN1YVpnZnl6MjhsbnZTVW04X1lSaUlhVVVwX0lRaDRzamVJSFU1bVJ0NlNUS09Bb0NqdmZVTy0xODJVNUVOZUhEYXd1QmFycEZoWHl3dFptVE5TNFE?oc=5",
+      "source": "mpamag.com",
+      "publishedAt": "2026-12-21T21:35:15+00:00",
+      "category": "housing",
+      "official": false,
+      "description": "House price slump could worsen in 2027, leaving first home buyers exposed mpamag.com"
+    },
+    {
+      "id": "e4c682020d0b73fa",
+      "title": "2026 in mortgages part II: Rewriting the property investor rulebook - mpamag.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaVB0NEpJcWt3UUduNHA2d1dxTXdYTkFGalhONEhUd0RUelhjdHhMQWF3Ym1PekFrdkVDdGFHaDc3c0hTRHVhbGFHN3BHckZyZHFwLWUyZzdyTjZ2d1hJYi1kaUpyeGl2NUM0TEN4U3U3QnlCemJXdnZwNjVDUkU5UjFaYktmS2Z4WDd0VVNEUnlDR0RQR3FVNGpqbl9lamMxazFwRTlKWlhPa3JrMjFMM0hB?oc=5",
+      "source": "mpamag.com",
+      "publishedAt": "2026-12-21T20:00:00+00:00",
+      "category": "housing",
+      "official": false,
+      "description": "2026 in mortgages part II: Rewriting the property investor rulebook mpamag.com"
     }
   ]
 }
